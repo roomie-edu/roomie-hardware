@@ -8515,7 +8515,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8602996315076898816"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C7542972.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8672,7 +8672,7 @@
 			(uuid "16096b5b-aeb2-4649-b363-1cabfd7dd0bd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/EASYEDA_MODELS/F1812_L4.5-W3.2-H1.0.step"
 			(offset
 				(xyz 0 0 0)
 			)
