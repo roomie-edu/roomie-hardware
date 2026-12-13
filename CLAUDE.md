@@ -175,6 +175,17 @@ Anything above 26 is new.
       LCSC, ideally JLCPCB basic, with a footprint close to USB4105 to limit rerouting). Alternatives:
       move or rotate J8 off J1's legs (its slot must stay at a board edge, so lots of rerouting), or
       trim J1's legs flush (hand assembly only). Owner said "not yet" (2026-12-13).
+- [ ] **Potentiometer U4 must be replaced (mainboard, not started).** The ALPS RK10J11R0A0H (C470766, flat
+      14 mm thumbwheel on B.Cu, centre about 5.5 mm inside the bottom edge) sticks out only about 1.6 mm past
+      the board edge. Requirement from the owner (2026-12-13): the housing's outer face is 15 mm from
+      the mounting-hole centre line (y = 119), so at y = 134. The wall is 3 mm thick (y 131–134), and the
+      wheel must stick out 1–2 mm beyond it, so to y = 135–136, i.e. **5–6 mm past the board edge**
+      (y = 130). Moving the RK10J out that far puts its side GND tabs (pad 6) and rear peg (pad 7)
+      off the board, and the 16 mm wheel variant gains only 1 mm, so the owner prefers a different part.
+      Candidates to evaluate: an upright thumbwheel at the board edge (trimmer with a press-on wheel, e.g.
+      Piher PT10/PT15, ACP CA9/CA14; usually THT, about 15 mm tall, so check the space on that side and the
+      expansion board above if on F), or a right-angle pot with a shaft plus a wheel. A quick LCSC search
+      found no fitting SMD part. Fallback: a board tongue under the pot.
 - [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
       (around 10 mm of it). If Wi-Fi range is weak, cut the pour back over that strip.
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
