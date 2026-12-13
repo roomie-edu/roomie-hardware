@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "project-roomie-main") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/project-roomie-main.kicad_sym") (options "") (descr ""))
+)

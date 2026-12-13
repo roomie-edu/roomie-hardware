@@ -1,0 +1,15 @@
+- GND shape neu machen!
+-- an der ESP Antenne mehr Platz lassen
+
+- eventuell ESP drehen und alles, was nah dran ist
+-- damit USB und SD oben kürzer geroutet werden können
+-- damit alle Anschlüsse kürzer geroutet werden können
+
+- J5, J4 und J7 als gewinkelt wäre besser
+
+-> microphone und led platine extra ... wird aber mit dieser verbunden über J6
+-- Position entsprechend anpassen
+
+-> Antenna extern hinzufügen?!
+
+- C17 verkleiner ?!

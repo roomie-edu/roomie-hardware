@@ -1,0 +1,147 @@
+# Roomie PCB (v0.8)
+
+KiCad 10 hardware for the "roomie" home-automation device: an ESP32-S3 mainboard plus a small
+expansion board (microphone + addressable LED), joined by a 12-pin 0.5 mm FPC cable.
+
+## Layout
+
+This folder (`roomie-hardware/`) is the git repo and the **only place to edit**.
+
+| Path | What it is |
+|---|---|
+| `mainboard/roomie_v08.kicad_{pro,sch,pcb}` | Mainboard project. `NOTES.txt` = original to-do notes (German). |
+| `expansion-board/roomie_v08_exp_board.kicad_{pro,sch,pcb}` | Expansion board project. |
+| `expansion-board/jlcpcb/` | JLCPCB order outputs (Gerber zip, BOM, CPL, ordering notes). |
+| `*/libs/` | Project-local symbol/footprint libs, loaded via `${KIPRJMOD}/libs/...` (`project-roomie-main` / `project-roomie`). |
+
+Outside the repo (in `../`, not committed):
+- `../_old/`: old project copies (IW, PG, PG-new, PG-fix as it was, v0_8). Reference only.
+- `../all_datasheets/`: datasheets. **Never commit datasheets** (the repo may be public; `.gitignore` blocks `*.pdf`).
+- `../libs/`: raw EasyEDA/vendor part downloads (.elibz etc.) the project libs were imported from. Not referenced by the projects.
+
+3D models for the EasyEDA-imported parts live in each board's `EASYEDA_MODELS/` (committed;
+`.gitignore` re-allows `*.step` only there). Fetched 2026-12-13 with
+`uvx easyeda2kicad --3d --lcsc_id=<C-number> --output <dir>/m` (v1.0.1), STEP files only.
+Mainboard: C88360 (J6 FH12), C269272 (U7/U8 keys), C42372553 (J3), C1121874 (J8 microSD), C470766 (U4 pot).
+Expansion: C88360 (J6), C4154873 (U2 WS2812B), C7484 (U1 SOT-23-5). Alignment checked in 3D renders.
+These are EasyEDA/LCSC models with no explicit redistribution licence.
+
+Decision (2026-12): PG is the base going forward. Its J6 pinout matches the expansion board; IW's
+J6 has the mic I2S pins in a different order and does **not** match the expansion board.
+Layout for both boards: Patrick Gerling. The title blocks say "Patrick Gerling (layout) / Dominik Weber".
+
+## Board facts
+
+**Mainboard:** 42 × 72 mm, 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
+antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
+(6, 11), (36, 11), (6, 61), (36, 61) mm. J6 = FH12-12S FPC on F.Cu at (164.85, 114.527), rot 180.
+
+**Expansion board:** 42 × 22 mm (same width as the mainboard), board origin (136.65, 103.96).
+Mic MK1 (ICS-43434, bottom port, hole through PCB) on B.Cu, J6 FPC on B.Cu at (154.0, 110.484).
+Mounting holes MH3 (142.65, 114.957) and MH4 (172.65, 114.957), i.e. relative (6, 11) and (36, 11).
+
+**Stack:** the expansion board sits about 2 cm above the mainboard's *bottom* hole pair (the end
+away from USB-C), not rotated, component side (B) facing down. The two J6 connectors are then
+directly above each other (within 0.01 mm) and face the same way. Mainboard pin N lands on
+expansion pin 13−N, which matches both schematics (checked for every signal). Use a U-loop
+FFC with contacts on the **same side** at both ends ("type A"), about 35–40 mm long (verify
+against the real standoff height).
+
+## Changes made since the PG-new original (formerly the "PG-fix" copy)
+
+### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
+- **GND fixes.**
+  - U5 (MAX98357-type amp, TQFN-16): pins 3/11/15 tied to the exposed pad. The exposed pad was
+    floating; it now reaches GND through pin 11 and a new via at (176.75, 115.1).
+  - New GND vias or tracks for U2 pad 2, C19, C10 (to J6 pad 13), the C4/C2 island
+    (via at 161.1, 73.7), J1 A12/B1 to the shield, and U1 pad 1 to the nearby via.
+- **Removed:** the unreferenced duplicate footprint on top of MH3, 6 floating vias, the dead-end
+  +3V3SD track.
+- **Thermals:** 20 small GND pads set to a solid zone connection (they were single-spoke).
+- **Track widths.**
+  - ESP32 +3V3 feed: 0.5 mm (0.3 mm on the segment next to the ESP_RESET via).
+  - Amp VBUSF from C14: 0.5 mm, with 0.25 mm necks at U5's pins.
+  - Speaker outputs: 0.5 mm where room allows, 0.2 mm where the pair runs tight.
+- **Silkscreen:** 33 reference labels repositioned; 0 silk warnings left.
+- **Left as-is on purpose:**
+  - MH2/MH4 inside the antenna keepout (owner says this is fine).
+  - Single spoke on the J1 shield THT pad (kept so it can be hand-soldered).
+  - Already-excluded DRC items: J1 hole clearance, 0.2 mm thermal vias under U1. Confirm with
+    the fab that it can drill 0.2 mm on a 2-layer board.
+
+### Expansion board (DRC: 0 violations, 0 unconnected)
+- **Test points.** TP5 (SD), TP6 (WS) and TP7 (CLK) were placed off the board; all three are now
+  on F.Cu.
+  - TP5 sits right above J6. SD runs up between J6's GND pins under the housing, then through a
+    via at (154.255, 108.8). J6 pin 6's GND via moved to (153.6, 109.7) to make room.
+  - TP6 and TP7 are near the bottom edge, fed through vias at (155.7, 113.375) and
+    (152.38, 114.45).
+- **Second mounting hole:** MH3 added (board-only footprint, a copy of MH4), mirrored to MH4.
+- **LED:** U2 (WS2812B) moved to **F.Cu (faces up)**. Its centre is 4.30 mm north and 3.85 mm
+  west of MH3's centre. The spec was 5.7 mm west, but 3.85 is the limit before the courtyard
+  leaves the board / pads break the 0.5 mm copper-edge clearance. DIN comes up through a via at
+  (147.35, 119.8) and runs on F.Cu past MH3 (VBUSF routing: see "JLCPCB prep"). GND goes to the
+  F.Cu pour.
+- Dead-end CLK stub removed; silkscreen cleaned.
+- **JLCPCB prep (2026-12-13).**
+  - C2 moved to F.Cu at (138.3, 107.7), right above U2's VDD pin, with its own GND via at
+    (139.3, 108.1). VBUSF now runs TP3 → via (151.5, 120.1) → F.Cu → C2 → U2 pin 2.
+  - J6, U1, U2 now have the SMD attribute (they were missing from the position file).
+  - TP1–TP7 are excluded from BOM and position files; JP1 from position files too. The TPs are
+    also `in_bom no` in the schematic.
+  - C1–C3 changed from C960916 (CL05B104KB5, extended) to **C1525** (CL05B104KO5NNNC, basic), in
+    both the schematic and the PCB.
+  - Bottom-side reference labels re-placed at the nearest free spot (they had drifted up to 4.5 mm away).
+  - Outputs are in `expansion-board/jlcpcb/`: `gerber_roomie_v08_exp_board.zip` (Gerbers +
+    PTH/NPTH drill), `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv`. **Regenerate them after any board change.**
+  - The remaining DRC items are 3 lib_footprint_mismatch warnings (only the SMD attribute differs).
+    ERC: 3 pin-type conflicts plus 1 symbol-library mismatch, all harmless.
+
+### Test-pad labels (both boards, 2026-12-13)
+- Test pads show their **signal name** on the silkscreen instead of "TPx": the Value field is on
+  silk, and the Reference field is hidden (still in the design).
+- Mainboard: VBUSF, 3V3, 3V3SD, GND (values unchanged). Expansion: GND, 3V3, VBUSF, DIN, SD, WS,
+  CLK. The last four values were renamed from LED / I2S_SD / I2S_WS / I2S_CLK in both schematic
+  and PCB.
+- Text is 1.0 mm high with a 0.15 mm stroke. Mainboard VBUSF is 0.8 mm (JLCPCB minimum). Its
+  label and GND are hand-placed to the right of their own pads; C4's label moved to make room.
+- Tooling: `tplabel.py` (switches the label to the value) and `silk_near.py` (`FIELD=value`,
+  `SILKGAP=<mm>`; keeps the stroke at 0.15 mm or more and 0.5 mm clear of holes).
+
+## Open points
+
+- [ ] Before ordering the expansion board:
+      - (Done: owner confirmed U2's pinout: 1 = DIN, 2 = VDD, 3 = DOUT, 4 = GND.)
+      - If JLCPCB's placement editor won't load, order with "Confirm Parts Placement: Yes" and
+        "Confirm Production file: Yes" and check the confirmation photos instead.
+      - Check every rotation in JLCPCB's placement preview, especially MK1 (stock KiCad
+        footprint), U2, J6 and U1.
+      - It's a two-sided assembly (C2 + U2 on top). Alternative: hand-solder those two.
+- [ ] Mainboard schematic: two mounting holes are both annotated **MH4**; there is no MH1.
+- [ ] Mainboard ERC: 13 warnings unchanged (10 lib symbol mismatches; pin conflicts on U5's exposed
+      pad and on J2 pins 7/9 vs a PWR_FLAG). Expansion ERC: 4 warnings. No schematic edits made yet.
+- [ ] U5 footprint differs from its library copy (lib_footprint_mismatch).
+- [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
+      (around 10 mm of it). If Wi-Fi range is weak, cut the pour back over that strip.
+- [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
+
+## Tooling notes (for Claude)
+
+- KiCad runs as a Flatpak: `flatpak run --command=kicad-cli org.kicad.KiCad ...` and
+  `flatpak run --command=python3 org.kicad.KiCad script.py` (pcbnew API, KiCad 10.0.8).
+- The Flatpak has its **own /tmp**: write outputs under `$HOME` (e.g. `~/.cache/claude-kicad-review/`).
+- DRC: `kicad-cli pcb drc --severity-all --schematic-parity --refill-zones [--save-board] -o out.rpt board.kicad_pcb`.
+- Helper scripts from this session live in `~/.cache/claude-kicad-review/s/` (that cache may be cleared):
+  - `findvia.py` — search clearance-checked via spots.
+  - `route.py` — grid A* router for one layer, with edge and hole clearance.
+  - `silk.py` — move colliding reference labels (first free spot; can drift far).
+  - `silk_near.py` — place labels at the nearest free spot, avoiding courtyards (preferred).
+  - `islands.py` — list disconnected copper of a net.
+  - `near.py`, `nets.py`, `fpinspect.py` — dump copper items, nets and pads.
+  - `crop.sh` — SVG export plus Inkscape crop to PNG.
+- Gotchas:
+  - Never name a script `inspect.py`: it shadows the stdlib and crashes pcbnew scripts.
+  - After `board.Remove()`, iterating `GetFootprints()` in the same session can yield broken SWIG
+    objects. Do footprint edits first, removals last.
+  - Inkscape needs `LC_ALL=C` (the German locale breaks `--export-area`).
+- Before a risky edit, back up the `.kicad_pcb` file. Re-run DRC after every change.

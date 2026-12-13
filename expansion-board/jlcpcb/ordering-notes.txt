@@ -1,0 +1,4 @@
+color black
+Confirm Parts Placement
+Photo Confirmation
+Assembly remark: MK1 is a bottom-port MEMS microphone: do not wash, keep the port hole clear

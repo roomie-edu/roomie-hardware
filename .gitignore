@@ -1,0 +1,34 @@
+# KiCad backups, caches and local UI state
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+\#auto_saved_files#
+*-unsaved-export-*
+~*.kicad_*
+
+# Generated 3D / CAD exports (regenerate from KiCad when needed)
+*.step
+*.stp
+*.stl
+*.wrl
+*.FCStd
+*.FCStd1
+
+# Datasheets are not redistributed in this repo
+*.pdf
+datasheets/
+
+# OS junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Large archives (keep order outputs: jlcpcb/*.zip is re-included below)
+*.zip
+!**/jlcpcb/*.zip
+
+# Exception: 3D models the footprints reference via ${KIPRJMOD}/EASYEDA_MODELS/
+!**/EASYEDA_MODELS/*.step
