@@ -11071,7 +11071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589039612832047104-C962136.pdf?response-content-disposition=attachment%3B%20filename%3DC962136.pdf%3B%20filename%2A%3DUTF-8%27%27C962136.pdf&x-oss-date=20260417T143640Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f34eacd5069183b857a48632670a3f98eda3297a19136a2c479162435234d469"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C962136.html"
 			(at 40.64 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11393,7 +11393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 144.78 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11744,7 +11744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706035999215616-C25905.pdf?response-content-disposition=attachment%3B%20filename%3DC25905.pdf%3B%20filename%2A%3DUTF-8%27%27C25905.pdf&x-oss-date=20260417T151032Z&x-oss-expires=1799&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5e758de7bc08ae5b5722cfd20385d067fbd5f9b5a845fd019fb9dbd0321b0ef3"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25905.html"
 			(at 64.77 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11858,7 +11858,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12438,7 +12438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706024414412800-C25105.pdf?response-content-disposition=attachment%3B%20filename%3DC25105.pdf%3B%20filename%2A%3DUTF-8%27%27C25105.pdf&x-oss-date=20260417T151927Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a121edb0eeba2221b4ae3087caec0bf3fcb20f4788869cf545fedbac8f185bee"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 210.82 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13063,7 +13063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 193.04 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13366,7 +13366,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 74.93 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13559,7 +13559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20260417T151644Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e10f98732dbc1177bd53e1f84b6ce006b30ba68ccb28a75e77a4bea6415caa88"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 144.78 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13671,7 +13671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706035999215616-C25905.pdf?response-content-disposition=attachment%3B%20filename%3DC25905.pdf%3B%20filename%2A%3DUTF-8%27%27C25905.pdf&x-oss-date=20260417T151032Z&x-oss-expires=1799&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5e758de7bc08ae5b5722cfd20385d067fbd5f9b5a845fd019fb9dbd0321b0ef3"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25905.html"
 			(at 64.77 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13785,7 +13785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 62.23 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14135,7 +14135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20260417T151644Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e10f98732dbc1177bd53e1f84b6ce006b30ba68ccb28a75e77a4bea6415caa88"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 223.52 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14247,7 +14247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706024414412800-C25105.pdf?response-content-disposition=attachment%3B%20filename%3DC25105.pdf%3B%20filename%2A%3DUTF-8%27%27C25105.pdf&x-oss-date=20260417T151927Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a121edb0eeba2221b4ae3087caec0bf3fcb20f4788869cf545fedbac8f185bee"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 218.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14809,7 +14809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 224.79 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15002,7 +15002,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 109.22 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15116,7 +15116,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 50.8 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15305,7 +15305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706024414412800-C25105.pdf?response-content-disposition=attachment%3B%20filename%3DC25105.pdf%3B%20filename%2A%3DUTF-8%27%27C25105.pdf&x-oss-date=20260417T151927Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a121edb0eeba2221b4ae3087caec0bf3fcb20f4788869cf545fedbac8f185bee"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 223.52 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -15499,7 +15499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588900229550911488-C14709.pdf?response-content-disposition=attachment%3B%20filename%3DC14709.pdf%3B%20filename%2A%3DUTF-8%27%27C14709.pdf&x-oss-date=20260412T195940Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5qNKMn4ibVzgKWAc07H1TkUO8Ebv6rthTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qcJa6Xlx4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWqpk1OgMjnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIkyabfKKWD5sagAFXV41jH56CzAmVkhIYCOdp86K69msTms1ivv8yQIP85OQLLjUq50MVKzLX1DDrv5dSWaSQO8Zb43J8tooeHQICMySHK%2F1bWPQFr4jdPEcOMI5598u2ThRExk%2BXv6t5mhy8LcAsMoXWJXdGRRVodHLiCoyG3w56Xl3kLBtp9zOroiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NY8csLdjR7gkqhv19A7N7PoFg%2F20260412%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2caa4653c93205ef7f36b9967ed907ce17ea77bc36cace2d46db7f23b8eea388"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C14709.html"
 			(at 80.01 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -15770,7 +15770,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 105.41 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -16278,7 +16278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706990813036544-C1603.pdf?response-content-disposition=attachment%3B%20filename%3DC1603.pdf%3B%20filename%2A%3DUTF-8%27%27C1603.pdf&x-oss-date=20260417T144109Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=92fa90209864958b633c9c2a681280ad3e097b3ac1cbc7556b1340191c5ae280"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1603.html"
 			(at 88.9 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -16390,7 +16390,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706024414412800-C25105.pdf?response-content-disposition=attachment%3B%20filename%3DC25105.pdf%3B%20filename%2A%3DUTF-8%27%27C25105.pdf&x-oss-date=20260417T151927Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a121edb0eeba2221b4ae3087caec0bf3fcb20f4788869cf545fedbac8f185bee"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 218.44 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -16772,7 +16772,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589039612832047104-C962136.pdf?response-content-disposition=attachment%3B%20filename%3DC962136.pdf%3B%20filename%2A%3DUTF-8%27%27C962136.pdf&x-oss-date=20260417T143640Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f34eacd5069183b857a48632670a3f98eda3297a19136a2c479162435234d469"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C962136.html"
 			(at 182.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -16884,7 +16884,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586178014928883712-C4131.pdf?response-content-disposition=attachment%3B%20filename%3DC4131.pdf%3B%20filename%2A%3DUTF-8%27%27C4131.pdf&x-oss-date=20260417T142631Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=39c3fa9a756fea20e34b798ba162a1d165e8ca7d2337ce822fd24a80fa4d6917"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C4131.html"
 			(at 38.1 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -17782,7 +17782,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579705919460069376-C25741.pdf?response-content-disposition=attachment%3B%20filename%3DC25741.pdf%3B%20filename%2A%3DUTF-8%27%27C25741.pdf&x-oss-date=20260417T141638Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6252e56222a8459f1a04c8fbf103ceb73988fc9eb867b433eaed1f62a712aa40"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 24.13 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -17896,7 +17896,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20260417T151644Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e10f98732dbc1177bd53e1f84b6ce006b30ba68ccb28a75e77a4bea6415caa88"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 217.17 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -19039,7 +19039,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 194.31 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19234,7 +19234,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 144.78 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -19348,7 +19348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -19833,7 +19833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706114218790912-C22775.pdf?response-content-disposition=attachment%3B%20filename%3DC22775.pdf%3B%20filename%2A%3DUTF-8%27%27C22775.pdf&x-oss-date=20260417T144924Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=be892231b3a8c8e96dd75005ea41c3e91b586e241ef9c3db6d3ae729e34597b5"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C22775.html"
 			(at 97.79 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -19947,7 +19947,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 172.72 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -20908,7 +20908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706024414412800-C25105.pdf?response-content-disposition=attachment%3B%20filename%3DC25105.pdf%3B%20filename%2A%3DUTF-8%27%27C25105.pdf&x-oss-date=20260417T151927Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=a121edb0eeba2221b4ae3087caec0bf3fcb20f4788869cf545fedbac8f185bee"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 223.52 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -21175,7 +21175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579705919460069376-C25741.pdf?response-content-disposition=attachment%3B%20filename%3DC25741.pdf%3B%20filename%2A%3DUTF-8%27%27C25741.pdf&x-oss-date=20260417T141638Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6252e56222a8459f1a04c8fbf103ceb73988fc9eb867b433eaed1f62a712aa40"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 203.2 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -21523,7 +21523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706114218790912-C22775.pdf?response-content-disposition=attachment%3B%20filename%3DC22775.pdf%3B%20filename%2A%3DUTF-8%27%27C22775.pdf&x-oss-date=20260417T144924Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=be892231b3a8c8e96dd75005ea41c3e91b586e241ef9c3db6d3ae729e34597b5"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C22775.html"
 			(at 97.79 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -22110,7 +22110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8556212101494185984-C25744.pdf?response-content-disposition=attachment%3B%20filename%3DC25744.pdf%3B%20filename%2A%3DUTF-8%27%27C25744.pdf&x-oss-date=20260417T151644Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5vNJPGHpupt5YGednXSonk7St9Ylajt0zz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaBPnAFw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspgQcN9DnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIG56r9qKWD5sagAFE62R2pyNiUYn5%2B%2F7IF8Sn6Hcbe7qawb8PYvVsVCUv3mg22kXYDwgdvoOjtL2yl8O8K6L1VfEAziRcg4VdyNXfHbWNpfGXa4DIqs3ZldtV149Nx%2F3%2Blkb5NZMYEFv%2FnlX2j0V7awYvjmSz7miSYWPMcemjvZ6oIxq1LMZncUOw6CAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NXxoK3K5LRCutScFynFPtzmF1%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=e10f98732dbc1177bd53e1f84b6ce006b30ba68ccb28a75e77a4bea6415caa88"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 278.13 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -22305,7 +22305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579706990813036544-C1603.pdf?response-content-disposition=attachment%3B%20filename%3DC1603.pdf%3B%20filename%2A%3DUTF-8%27%27C1603.pdf&x-oss-date=20260417T144109Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=92fa90209864958b633c9c2a681280ad3e097b3ac1cbc7556b1340191c5ae280"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1603.html"
 			(at 83.82 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -22419,7 +22419,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588955183270776832-C960916.pdf?response-content-disposition=attachment%3B%20filename%3DC960916.pdf%3B%20filename%2A%3DUTF-8%27%27C960916.pdf&x-oss-date=20260416T180525Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5rtLfnlgK11z4%2BcMWDbtXphdMxkhYHFozz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qbAn0lxw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWkqgwuxuDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIsuqXQ6KWD5sagAEZ5qJajJR0lC4cydXWeg0JfOq5pcevsJ0ut2rolFnWNlJaH4d6TEDK5anjzatLCY38CIIjhLyUDoY3ZH6%2FehiXzpnBTFEBVOlNtORi1M1ZzU2E1rHxWwrFYtT1JG1y2nh%2B6Ywmvm%2BpSbb%2FMyE33aUd7sj9%2BzaYBtWX1ETfZTmLUiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NYXfCQmrTxMw3FjQz4xCHjDnA%2F20260416%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8a56fc1dd2fc12f35a4ca0f5a2026e7439227b6e1524e3f9f618fb5a6de74efd"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C960916.html"
 			(at 147.32 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -23485,7 +23485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579705919460069376-C25741.pdf?response-content-disposition=attachment%3B%20filename%3DC25741.pdf%3B%20filename%2A%3DUTF-8%27%27C25741.pdf&x-oss-date=20260417T141638Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr5naPsPxv7RGw46zRGr03DM0TuBbtY7Z0Dz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYYr1AJw4J7b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoqmxfhdDnSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIPtXvDqKWD5sagAF2phXcEoRbVl%2BR6vM2KsX3WDAJ3hBf4M%2BFE8GGqYXFBvna1lmTDenpM4NjE2kjESKeDuFzB9obvLwO786xTyk8BC6w4fEJBwxU09KZD00paWGLH1vjfQllOtyI5x1MWL4VeYnIYHDFjFfEyjRVIkG6n48LTfylHES7eXVpcIKJrCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NZouyERkgtLXFLE83aBowZKr2%2F20260417%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6252e56222a8459f1a04c8fbf103ceb73988fc9eb867b433eaed1f62a712aa40"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 24.13 181.61 0)
 			(hide yes)
 			(show_name no)
