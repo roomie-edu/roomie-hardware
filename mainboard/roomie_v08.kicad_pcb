@@ -8120,6 +8120,7 @@
 		(property "Reference" "U8"
 			(at -4.262229 -0.0192 180)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "74c53f82-403c-4b80-b4c9-54bc0ccc40e0")
 			(effects
 				(font
@@ -8128,9 +8129,9 @@
 				)
 			)
 		)
-		(property "Value" "RESET"
-			(at 0 2.4005 90)
-			(layer "F.Fab")
+		(property "Value" "RST"
+			(at 0 -3.414966 0)
+			(layer "F.SilkS")
 			(uuid "8254edb3-d2af-47ab-97d1-739ae432ed42")
 			(effects
 				(font
@@ -10819,6 +10820,7 @@
 		(property "Reference" "U7"
 			(at 0 -2.430433 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ab96552b-54bd-43a6-92e6-8f0176f755e6")
 			(effects
 				(font
@@ -10828,8 +10830,8 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 0 2.4005 0)
-			(layer "F.Fab")
+			(at 0 -2.814966 0)
+			(layer "F.SilkS")
 			(uuid "8b84bd2d-4650-4f73-af28-801acad7e78c")
 			(effects
 				(font

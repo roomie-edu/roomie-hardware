@@ -22950,7 +22950,7 @@
 				)
 			)
 		)
-		(property "Value" "RESET"
+		(property "Value" "RST"
 			(at 224.79 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
