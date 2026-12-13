@@ -32,7 +32,8 @@ Outside the repo (in `../`, not committed):
 3D models for the EasyEDA-imported parts live in each board's `EASYEDA_MODELS/` (committed;
 `.gitignore` re-allows `*.step` only there). Fetched 2026-12-13 with
 `uvx easyeda2kicad --3d --lcsc_id=<C-number> --output <dir>/m` (v1.0.1), STEP files only.
-Mainboard: C88360 (J6 FH12), C269272 (U7/U8 keys), C42372553 (J3), C1121874 (J8 microSD), C470766 (U4 pot).
+Mainboard: C88360 (J6 FH12), C269272 (U7/U8 keys), C42372553 (J3), C1121874 (J8 microSD), C470766 (U4 pot),
+C7542972 (F1 PTC fuse; KiCad's stock library has no 1812 fuse model).
 Expansion: C88360 (J6), C4154873 (U2 WS2812B), C7484 (U1 SOT-23-5). Alignment checked in 3D renders.
 These are EasyEDA/LCSC models with no explicit redistribution licence.
 
@@ -49,7 +50,9 @@ or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roo
 
 **Mainboard:** 42 × 72 mm, 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
 antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
-(6, 11), (36, 11), (6, 61), (36, 61) mm. J6 = FH12-12S FPC on F.Cu at (164.85, 114.527), rot 180.
+(6, 11) MH1, (36, 11) MH2, (36, 61) MH3, (6, 61) MH4 mm, numbered clockwise from top left (USB-C at the
+top, seen from F). They are board-only footprints, not in the schematic; renamed 2026-12-13, the old names were
+MH3/MH2/MH4/MH4 (one duplicate). Their labels sit diagonally next to each hole. J6 = FH12-12S FPC on F.Cu at (164.85, 114.527), rot 180.
 
 **Expansion board:** 42 × 22 mm (same width as the mainboard), board origin (136.65, 103.96).
 Mic MK1 (ICS-43434, bottom port, hole through PCB) on B.Cu, J6 FPC on B.Cu at (154.0, 110.484).
@@ -65,16 +68,16 @@ against the real standoff height).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
-Known DRC baseline with `--severity-all`: **27 items**, all intentional or pre-existing. They are
-12 drill_out_of_range (0.2 mm thermal vias), 4 hole_clearance, 3 items_not_allowed (MH2/MH4 in the
-antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (J1 shield) and
-1 lib_footprint_mismatch (U5). Anything above 27 is new.
+Known DRC baseline with `--severity-all`: **26 items**, all intentional or pre-existing. They are
+12 drill_out_of_range (0.2 mm thermal vias), 4 hole_clearance, 3 items_not_allowed (MH2/MH3 in the
+antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper and 1 starved_thermal (J1 shield).
+Anything above 26 is new.
 - **GND fixes.**
   - U5 (MAX98357-type amp, TQFN-16): pins 3/11/15 tied to the exposed pad. The exposed pad was
     floating; it now reaches GND through pin 11 and a new via at (176.75, 115.1).
   - New GND vias or tracks for U2 pad 2, C19, C10 (to J6 pad 13), the C4/C2 island
     (via at 161.1, 73.7), J1 A12/B1 to the shield, and U1 pad 1 to the nearby via.
-- **Removed:** the unreferenced duplicate footprint on top of MH3, 6 floating vias, the dead-end
+- **Removed:** the unreferenced duplicate footprint on top of MH1 (then called MH3), 6 floating vias, the dead-end
   +3V3SD track.
 - **Thermals:** 20 small GND pads set to a solid zone connection (they were single-spoke).
 - **Track widths.**
@@ -83,7 +86,7 @@ antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (
   - Speaker outputs: 0.5 mm where room allows, 0.2 mm where the pair runs tight.
 - **Silkscreen:** 33 reference labels repositioned; 0 silk warnings left.
 - **Left as-is on purpose:**
-  - MH2/MH4 inside the antenna keepout (owner says this is fine).
+  - MH2/MH3 inside the antenna keepout (owner says this is fine).
   - Single spoke on the J1 shield THT pad (kept so it can be hand-soldered).
   - Already-excluded DRC items: J1 hole clearance, 0.2 mm thermal vias under U1. Confirm with
     the fab that it can drill 0.2 mm on a 2-layer board.
@@ -113,7 +116,7 @@ antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (
   - Bottom-side reference labels re-placed at the nearest free spot (they had drifted up to 4.5 mm away).
   - Outputs are in `expansion-board/jlcpcb/`: `gerber_roomie_v08_exp_board.zip` (Gerbers +
     PTH/NPTH drill), `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv`. **Regenerate them after any board change.**
-  - The remaining DRC items are 3 lib_footprint_mismatch warnings (only the SMD attribute differs).
+  - DRC: 0 items (the 3 lib_footprint_mismatch warnings went away once the library got the SMD type).
     ERC: 3 pin-type conflicts plus 1 symbol-library mismatch, all harmless.
 
 ### Test-pad labels (both boards, 2026-12-13)
@@ -124,9 +127,27 @@ antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (
   and PCB.
 - Text is 1.0 mm high with a 0.15 mm stroke. Mainboard VBUSF is 0.8 mm (JLCPCB minimum). Its
   label and GND are hand-placed to the right of their own pads; C4's label moved to make room.
+- Buttons are labelled the same way: U7 = **BOOT** (below the button), U8 = **RST** (to its right, in the
+  copper-free antenna strip). U8's value was renamed RESET → RST in the schematic and PCB.
 - The expansion Gerber zip was regenerated after this change.
+- Hand-plugged connectors have silk user texts (not fields, so the schematic is untouched) with the
+  reference hidden: J4 **BTN RED**, J5 **BTN GREEN**, J7 **SPEAKER**. BTN RED and SPEAKER run vertically
+  on the outer side of their connectors (towards the board edge), because the MH4/MH3 screw heads would cover them above.
+- **J7 (speaker) moved to F.Cu** (it was on B.Cu). Rotated so the housing faces the board edge like J4;
+  facing MH3 it would sit ~3.3 mm from the hole centre, in the way of a top-side standoff. Since the pads
+  swap places in that orientation, J7's pins were swapped in both schematic (symbol at rot 180, no mirror)
+  and PCB: pin 1 = SPK_OUTN, pin 2 = SPK_OUTP. Speaker polarity doesn't matter (owner).
 - Tooling: `tplabel.py` (switches the label to the value) and `silk_near.py` (`FIELD=value`,
   `SILKGAP=<mm>`; keeps the stroke at 0.15 mm or more and 0.5 mm clear of holes).
+
+### Footprint types and library sync (both boards, 2026-12-13)
+- All project-library footprints (`*/libs/footprints/*.pretty`) were EasyEDA imports with no footprint type.
+  They now have `(attr smd)`, except RES-SMD_RK10J11R0A0H (THT pegs).
+- Mainboard J6, J3, J8, U7, U8 were also untyped on the board and missing from `--smd-only` position
+  files; they are now SMD.
+- U5: its silkscreen was replaced with the current KiCad library version (pin-1 arrow at the corner),
+  and its reference label was moved. Copper is unchanged.
+- F1: now uses the LCSC model `EASYEDA_MODELS/F1812_L4.5-W3.2-H1.0.step`, and its Datasheet field is an LCSC link.
 
 ## Open points
 
@@ -140,10 +161,11 @@ antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (
         (recommended: bottom-only Economic assembly, then hand-solder C2/U2).
       - The board is 42 × 22 mm, below JLCPCB's 70 × 70 mm minimum for standard assembly, so let
         JLCPCB add edge rails, or use Economic. No stencil needed when JLCPCB assembles.
-- [ ] Mainboard schematic: two mounting holes are both annotated **MH4**; there is no MH1.
 - [ ] Mainboard ERC (`--severity-all`): 13 warnings unchanged (10 lib symbol mismatches; pin conflicts on U5's exposed
       pad and on J2 pins 7/9 vs a PWR_FLAG). Expansion ERC: 4 warnings. No schematic edits made yet.
-- [ ] U5 footprint differs from its library copy (lib_footprint_mismatch).
+- [ ] U4 (pot, RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins
+      with 2 THT pegs, so "SMD" would raise a DRC type mismatch. Pick SMD/THT (or exclude it from the
+      position file) depending on whether JLCPCB should place it. Today `--smd-only` CPL exports skip it.
 - [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
       (around 10 mm of it). If Wi-Fi range is weak, cut the pour back over that strip.
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
@@ -156,6 +178,9 @@ antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (
 - DRC: `kicad-cli pcb drc --severity-all --schematic-parity --refill-zones [--save-board] -o out.rpt board.kicad_pcb`.
 - Datasheet-link cleanup: regex `"https?://jlc-prod-smt\.oss-[^"]*?-(C\d+)\.pdf\?[^"]*"` →
   `"https://www.lcsc.com/product-detail/\1.html"` over `.kicad_sch`, `.kicad_pcb` and `libs/symbols/*.kicad_sym`.
+  A second kind, `https://jlcpcb.com/api/file/downloadByFileSystemAccessId/<id>`, carries no C-number, so
+  the regex misses it. Map each one by hand to the part's `JLCPCB Part #` / LCSC field. F1 is fixed; about
+  24 others remain in both boards (schematic, PCB, mainboard symbol lib).
 - 3D render check: `kicad-cli pcb render --side top|bottom --quality high --zoom N -o out.png board.kicad_pcb`.
 - Helper scripts from this session live in `~/.cache/claude-kicad-review/s/` (that cache may be cleared):
   - `findvia.py` — search clearance-checked via spots.
