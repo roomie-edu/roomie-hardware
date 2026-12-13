@@ -16535,7 +16535,7 @@
 		(descr "TQFN, 16 Pin (https://pdfserv.maximintegrated.com/package_dwgs/21-0136.PDF (T1633-5), https://pdfserv.maximintegrated.com/land_patterns/90-0032.PDF)")
 		(tags "TQFN NoLead")
 		(property "Reference" "U5"
-			(at -1.84 2.7975 0)
+			(at -2.7 0 0)
 			(layer "B.SilkS")
 			(uuid "ca302e7a-01a8-4259-ac53-cbf177d53d84")
 			(effects
@@ -16652,14 +16652,14 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.61 1.61)
+			(start -1.313241 1.61)
 			(end -1.135 1.61)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "5bd4a79b-2c61-49d1-9875-cb8065d06e9a")
+			(uuid "edd27cf1-e6d6-476f-ac0e-b6d52c0f73d6")
 		)
 		(fp_line
 			(start 1.135 1.61)
@@ -16669,7 +16669,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "9c38756b-5e6f-4e5e-8544-6bdb52855eaa")
+			(uuid "038f14bb-dd71-4f36-ae88-e2c7cb40997c")
 		)
 		(fp_line
 			(start 1.61 1.61)
@@ -16679,17 +16679,17 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "687401ab-ac96-48e0-9613-ea7c94c03188")
+			(uuid "ebd9c1f6-caa4-4f4b-b327-f6ebcc75b4c0")
 		)
 		(fp_line
 			(start -1.61 1.135)
-			(end -1.61 1.61)
+			(end -1.61 1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "fcf79e35-ccfc-47a2-beb3-24c44f581bc2")
+			(uuid "f883dde6-4b0a-412c-8cdc-7c3eefc21967")
 		)
 		(fp_line
 			(start 1.61 -1.135)
@@ -16699,7 +16699,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "03202931-dd08-4bce-aca9-32c4c575bcd8")
+			(uuid "aca32fab-6f63-4729-a379-d81029642b2b")
 		)
 		(fp_line
 			(start -1.61 -1.61)
@@ -16709,7 +16709,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "8cb129bb-84ac-471b-8bd4-6ad1454b20f9")
+			(uuid "a7b373bb-dac8-44b9-b419-01ee48c8c8a0")
 		)
 		(fp_line
 			(start -1.135 -1.61)
@@ -16719,7 +16719,7 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "36877525-c37e-4afd-9b69-4fd50f26a433")
+			(uuid "176172c1-a51b-4f56-832c-031a1fff209a")
 		)
 		(fp_line
 			(start 1.61 -1.61)
@@ -16729,11 +16729,11 @@
 				(type solid)
 			)
 			(layer "B.SilkS")
-			(uuid "6765109a-1e7f-47c5-b13f-52977a30700a")
+			(uuid "bd8c12bb-b82b-4d4c-a687-a1be719527dc")
 		)
 		(fp_poly
 			(pts
-				(xy -2.12 0.75) (xy -2.45 0.51) (xy -2.45 0.99)
+				(xy -1.61 1.61) (xy -1.85 1.94) (xy -1.37 1.94)
 			)
 			(stroke
 				(width 0.12)
@@ -16741,7 +16741,7 @@
 			)
 			(fill yes)
 			(layer "B.SilkS")
-			(uuid "b4bac460-9598-47c7-9d72-d177445c61a2")
+			(uuid "9ffdd574-bedb-4c67-a002-d3771d7c2864")
 		)
 		(fp_line
 			(start -1.13 2.1)
