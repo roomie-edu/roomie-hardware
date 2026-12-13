@@ -6,6 +6,16 @@ expansion board (microphone + addressable LED), joined by a 12-pin 0.5 mm FPC ca
 ## Layout
 
 This folder (`roomie-hardware/`) is the git repo and the **only place to edit**.
+Remote: GitHub `roomie-edu/roomie-hardware` (organization; moved from `DominikMWeber/` on 2026-12-13), branch `main` (may become public).
+
+Git rules (owner's wishes):
+- Commit and push only when asked. Commits go out **under the owner's name only**: author and committer
+  are the owner, and there's **no** `Co-Authored-By: Claude` trailer.
+- Never commit datasheets (PDFs) or other third-party documents. Datasheet fields should hold plain LCSC
+  links (`https://www.lcsc.com/product-detail/<C-number>.html`), never signed JLCPCB/Aliyun download
+  URLs (`...aliyuncs.com/...x-oss-security-token...`). EasyEDA imports bring those in, so clean them before
+  committing. Note: the first commit (`ca95e49`) still contains 80 such URLs, with expired tokens;
+  `00a9ada` replaced them.
 
 | Path | What it is |
 |---|---|
@@ -30,6 +40,11 @@ Decision (2026-12): PG is the base going forward. Its J6 pinout matches the expa
 J6 has the mic I2S pins in a different order and does **not** match the expansion board.
 Layout for both boards: Patrick Gerling. The title blocks say "Patrick Gerling (layout) / Dominik Weber".
 
+**Title blocks** (bottom right, all four sheets, schematic and PCB): title, date 2026-12-13, Rev **A**
+(nothing fabricated yet; bump the rev after an ordered version changes), company as above. Comments 1–4:
+board summary (chip, 2 layers, 1.6 mm, size); J6 FFC (type A, same-side contacts); stacking (mainboard)
+or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roomie-hardware repo".
+
 ## Board facts
 
 **Mainboard:** 42 × 72 mm, 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
@@ -50,6 +65,10 @@ against the real standoff height).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
+Known DRC baseline with `--severity-all`: **27 items**, all intentional or pre-existing. They are
+12 drill_out_of_range (0.2 mm thermal vias), 4 hole_clearance, 3 items_not_allowed (MH2/MH4 in the
+antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper, 1 starved_thermal (J1 shield) and
+1 lib_footprint_mismatch (U5). Anything above 27 is new.
 - **GND fixes.**
   - U5 (MAX98357-type amp, TQFN-16): pins 3/11/15 tied to the exposed pad. The exposed pad was
     floating; it now reaches GND through pin 11 and a new via at (176.75, 115.1).
@@ -105,6 +124,7 @@ against the real standoff height).
   and PCB.
 - Text is 1.0 mm high with a 0.15 mm stroke. Mainboard VBUSF is 0.8 mm (JLCPCB minimum). Its
   label and GND are hand-placed to the right of their own pads; C4's label moved to make room.
+- The expansion Gerber zip was regenerated after this change.
 - Tooling: `tplabel.py` (switches the label to the value) and `silk_near.py` (`FIELD=value`,
   `SILKGAP=<mm>`; keeps the stroke at 0.15 mm or more and 0.5 mm clear of holes).
 
@@ -116,9 +136,12 @@ against the real standoff height).
         "Confirm Production file: Yes" and check the confirmation photos instead.
       - Check every rotation in JLCPCB's placement preview, especially MK1 (stock KiCad
         footprint), U2, J6 and U1.
-      - It's a two-sided assembly (C2 + U2 on top). Alternative: hand-solder those two.
+      - It's a two-sided assembly (C2 + U2 on top). Alternative: hand-solder those two
+        (recommended: bottom-only Economic assembly, then hand-solder C2/U2).
+      - The board is 42 × 22 mm, below JLCPCB's 70 × 70 mm minimum for standard assembly, so let
+        JLCPCB add edge rails, or use Economic. No stencil needed when JLCPCB assembles.
 - [ ] Mainboard schematic: two mounting holes are both annotated **MH4**; there is no MH1.
-- [ ] Mainboard ERC: 13 warnings unchanged (10 lib symbol mismatches; pin conflicts on U5's exposed
+- [ ] Mainboard ERC (`--severity-all`): 13 warnings unchanged (10 lib symbol mismatches; pin conflicts on U5's exposed
       pad and on J2 pins 7/9 vs a PWR_FLAG). Expansion ERC: 4 warnings. No schematic edits made yet.
 - [ ] U5 footprint differs from its library copy (lib_footprint_mismatch).
 - [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
@@ -131,11 +154,18 @@ against the real standoff height).
   `flatpak run --command=python3 org.kicad.KiCad script.py` (pcbnew API, KiCad 10.0.8).
 - The Flatpak has its **own /tmp**: write outputs under `$HOME` (e.g. `~/.cache/claude-kicad-review/`).
 - DRC: `kicad-cli pcb drc --severity-all --schematic-parity --refill-zones [--save-board] -o out.rpt board.kicad_pcb`.
+- Datasheet-link cleanup: regex `"https?://jlc-prod-smt\.oss-[^"]*?-(C\d+)\.pdf\?[^"]*"` →
+  `"https://www.lcsc.com/product-detail/\1.html"` over `.kicad_sch`, `.kicad_pcb` and `libs/symbols/*.kicad_sym`.
+- 3D render check: `kicad-cli pcb render --side top|bottom --quality high --zoom N -o out.png board.kicad_pcb`.
 - Helper scripts from this session live in `~/.cache/claude-kicad-review/s/` (that cache may be cleared):
   - `findvia.py` — search clearance-checked via spots.
   - `route.py` — grid A* router for one layer, with edge and hole clearance.
   - `silk.py` — move colliding reference labels (first free spot; can drift far).
   - `silk_near.py` — place labels at the nearest free spot, avoiding courtyards (preferred).
+    Args: `board F|B maxdist [refs]`. Env: `FIELD=value` moves the Value field; `SILKGAP=<mm>` sets
+    text-to-text spacing (use about 0.5 mm so labels don't read as one word). Check the result visually:
+    it can put a label next to the wrong one of two adjacent pads.
+  - `tplabel.py` — show TP values on silk and hide the TP references.
   - `islands.py` — list disconnected copper of a net.
   - `near.py`, `nets.py`, `fpinspect.py` — dump copper items, nets and pads.
   - `crop.sh` — SVG export plus Inkscape crop to PNG.
