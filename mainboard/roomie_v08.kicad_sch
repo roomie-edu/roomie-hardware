@@ -17272,8 +17272,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 102.87 165.1 0)
-		(mirror y)
+		(at 102.87 167.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
