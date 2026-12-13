@@ -166,6 +166,15 @@ Anything above 26 is new.
 - [ ] U4 (pot, RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins
       with 2 THT pegs, so "SMD" would raise a DRC type mismatch. Pick SMD/THT (or exclude it from the
       position file) depending on whether JLCPCB should place it. Today `--smd-only` CPL exports skip it.
+- [ ] **USB-C J1 vs microSD J8 (mainboard, not fixed yet).** J8 (XKTF-015-N, B.Cu) is already pure SMD, but
+      J1 (GCT USB4105-GF-A, F.Cu) has 4 soldered shield legs (slots at x 164.18/172.82, y 59.92/64.11) and
+      2 NPTH plastic pegs (165.61/171.39, 63.6). All six come out on the bottom **inside J8's body
+      outline**, so J8 can't sit flat on top of the protruding legs and solder, and J1's legs can't be
+      reworked once J8 is fitted. DRC doesn't flag it (no copper clash, the shield is GND). Preferred
+      fix: swap J1 for a USB-C receptacle whose shell has SMD-only tabs and short or no pegs (search
+      LCSC, ideally JLCPCB basic, with a footprint close to USB4105 to limit rerouting). Alternatives:
+      move or rotate J8 off J1's legs (its slot must stay at a board edge, so lots of rerouting), or
+      trim J1's legs flush (hand assembly only). Owner said "not yet" (2026-12-13).
 - [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
       (around 10 mm of it). If Wi-Fi range is weak, cut the pour back over that strip.
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
