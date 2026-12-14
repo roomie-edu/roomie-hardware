@@ -131,7 +131,8 @@ Anything above 26 is new.
   copper-free antenna strip). U8's value was renamed RESET → RST in the schematic and PCB.
 - The expansion Gerber zip was regenerated after this change.
 - Hand-plugged connectors have silk user texts (not fields, so the schematic is untouched) with the
-  reference hidden: J4 **BTN RED**, J5 **BTN GREEN**, J7 **SPEAKER**. BTN RED and SPEAKER run vertically
+  reference hidden: J4 **BTN RED**, J5 **BTN GREEN**, J7 **SPEAKER**, J2 **JTAG** (TC2050 Tag-Connect),
+  J3 **UART** (ESP-PROG UART header). BTN RED and SPEAKER run vertically
   on the outer side of their connectors (towards the board edge), because the MH4/MH3 screw heads would cover them above.
 - **J7 (speaker) moved to F.Cu** (it was on B.Cu). Rotated so the housing faces the board edge like J4;
   facing MH3 it would sit ~3.3 mm from the hole centre, in the way of a top-side standoff. Since the pads

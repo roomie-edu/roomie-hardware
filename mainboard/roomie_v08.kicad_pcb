@@ -513,6 +513,7 @@
 		(property "Reference" "J2"
 			(at 0 2.9 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f4722dd8-d846-49ea-9166-ffec8fc36b31")
 			(effects
 				(font
@@ -1189,6 +1190,17 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "49e66493-3e86-43d2-8608-eabeff4bf8b0")
+		)
+		(fp_text user "JTAG"
+			(at 0 2.9 0)
+			(layer "F.SilkS")
+			(uuid "a49ec288-794b-4381-b66a-95d34acda3bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(fp_text user "6.35mm Z-KEEPOUT"
 			(at 1 2.75 0)
@@ -9461,6 +9473,7 @@
 		(property "Reference" "J3"
 			(at 0 -4.225 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3a483340-5626-4fe1-85ed-5d5dac76c25b")
 			(effects
 				(font
@@ -9750,6 +9763,17 @@
 			)
 			(layer "F.Fab")
 			(uuid "456fea05-ef10-449a-9d05-02213960be42")
+		)
+		(fp_text user "UART"
+			(at 0 -4.225 0)
+			(layer "F.SilkS")
+			(uuid "22a85a3a-0677-4804-bee5-90d56dff4b81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
