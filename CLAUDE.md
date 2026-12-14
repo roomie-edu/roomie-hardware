@@ -148,6 +148,9 @@ Anything above 26 is new.
   files; they are now SMD.
 - U5: its silkscreen was replaced with the current KiCad library version (pin-1 arrow at the corner),
   and its reference label was moved. Copper is unchanged.
+- U5 3D model: the stock footprint points to `TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm.step`, which KiCad's
+  3D library doesn't ship, so U5 rendered empty. It now uses the stock `..._EP1.6x1.6mm.step` (same body and
+  pins, only the hidden exposed pad differs). Pin-1 orientation checked in a bottom render (2026-12-14).
 - F1: now uses the LCSC model `EASYEDA_MODELS/F1812_L4.5-W3.2-H1.0.step`, and its Datasheet field is an LCSC link.
 
 ## Open points
