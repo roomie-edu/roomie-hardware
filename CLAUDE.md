@@ -190,8 +190,16 @@ Anything above 26 is new.
       Piher PT10/PT15, ACP CA9/CA14; usually THT, about 15 mm tall, so check the space on that side and the
       expansion board above if on F), or a right-angle pot with a shaft plus a wheel. A quick LCSC search
       found no fitting SMD part. Fallback: a board tongue under the pot.
-- [ ] The expansion board's GND pour ends up about 2 cm above part of the ESP32 antenna strip
-      (around 10 mm of it). If Wi-Fi range is weak, cut the pour back over that strip.
+- [ ] **Expansion GND pour vs. ESP32 antenna keepout (left as-is on purpose, 2026-12-14).** Measured with the
+      expansion board stacked (J6 over J6, offset exp → main = +10.85, +4.043 mm):
+      - Antenna (module end) in mainboard coordinates: x 183.1–189.1, y 86–104. U1's footprint keepout: x ≥ 183.1, y 71–119.
+      - The expansion GND pour (F.Cu and B.Cu) overlaps the keepout in a strip of about 5.9 × 10.5 mm (58 mm²),
+        main x 183.1–189, y 108.5–119. That is the corner around expansion MH4 (over mainboard MH3).
+      - So it's only over the keepout margin, not over the antenna: about 4.5 mm past its end sideways and
+        about 2 cm above it, roughly 20 mm away in a straight line. DRC can't see it (separate boards).
+      - Decision: leave it and test Wi-Fi range on the first boards. If range is weak, add a no-copper area on both
+        layers of the expansion board over that corner (check MH4's GND stays connected, then DRC and regenerate
+        `jlcpcb/`). It gets worse if the real standoff height ends up well below 2 cm.
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
 
 ## Tooling notes (for Claude)
