@@ -117,7 +117,7 @@ Anything above 26 is new.
   - Outputs are in `expansion-board/jlcpcb/`: `gerber_roomie_v08_exp_board.zip` (Gerbers +
     PTH/NPTH drill), `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv`. **Regenerate them after any board change.**
   - DRC: 0 items (the 3 lib_footprint_mismatch warnings went away once the library got the SMD type).
-    ERC: 3 pin-type conflicts plus 1 symbol-library mismatch, all harmless.
+    ERC: 3 pin-type conflicts, all harmless (the symbol-library mismatch is gone since 2026-12-14, see below).
 
 ### Test-pad labels (both boards, 2026-12-13)
 - Test pads show their **signal name** on the silkscreen instead of "TPx": the Value field is on
@@ -140,6 +140,24 @@ Anything above 26 is new.
   and PCB: pin 1 = SPK_OUTN, pin 2 = SPK_OUTP. Speaker polarity doesn't matter (owner).
 - Tooling: `tplabel.py` (switches the label to the value) and `silk_near.py` (`FIELD=value`,
   `SILKGAP=<mm>`; keeps the stroke at 0.15 mm or more and 0.5 mm clear of holes).
+
+### Customised symbols moved to the project libraries (both boards, 2026-12-14)
+- The 10 `lib_symbol_mismatch` ERC warnings were stock KiCad symbols that differ from today's library. They
+  were moved unchanged into the project libs, and the schematics now point there. Wiring is unchanged (netlists identical).
+  **Don't relink them to the stock library or run "Update Symbols from Library" against it**:
+  - `SolderJumper_2_Open` (mainboard JP1–JP6, JP8; expansion JP1): older version, pins at ±3.81 mm (stock: ±5.08).
+  - `USB_C_Receptacle_USB2.0_16P` (J1): D+/D−/CC1/CC2 pins rearranged by hand; carries the USB4105 fields.
+  - `TC2050` (J2): JTAG pin names/types, wider body, right pins at 20.32 mm (stock: bare passive pins at 7.62).
+  - `Micro_SD_Card_Det1` (J8): shield pin numbered `10` (stock: `SH`), which matches footprint pad 10.
+- J2 pins 7 and 9 were renamed RTCLK/nTRST → **GND** (power_in). That matches the ESP-Prog 10-pin JTAG layout the board uses
+  (1 VDD, 2 TMS, 3/5/7/9 GND, 4 TCK, 6 TDO, 8 TDI, 10 NC) and removed the 2 J2-vs-PWR_FLAG warnings.
+- Gotcha: `kicad-cli sch erc` lists **every stored exclusion from `.kicad_pro`** as "warning (excluded)", even when the
+  violation is gone. The stale entries were removed from `erc_exclusions` in both `.kicad_pro` files. To test whether
+  a warning is real, rerun ERC on a copy with the exclusion deleted.
+- `MAX98357A` (U5) moved too, with pin 17 (PAD) changed from unspecified to **passive**. Per the datasheet the exposed
+  pad is not internally connected and only needs a ground plane for heat; it's wired to GND.
+- ERC now (`--severity-all`): **mainboard 0**, expansion 3 (U2 pin types). No ERC exclusions left in the mainboard project.
+  DRC unchanged.
 
 ### Footprint types and library sync (both boards, 2026-12-13)
 - All project-library footprints (`*/libs/footprints/*.pretty`) were EasyEDA imports with no footprint type.
@@ -165,8 +183,20 @@ Anything above 26 is new.
         (recommended: bottom-only Economic assembly, then hand-solder C2/U2).
       - The board is 42 × 22 mm, below JLCPCB's 70 × 70 mm minimum for standard assembly, so let
         JLCPCB add edge rails, or use Economic. No stencil needed when JLCPCB assembles.
-- [ ] Mainboard ERC (`--severity-all`): 13 warnings unchanged (10 lib symbol mismatches; pin conflicts on U5's exposed
-      pad and on J2 pins 7/9 vs a PWR_FLAG). Expansion ERC: 4 warnings. No schematic edits made yet.
+- [ ] Expansion ERC: 3 warnings (U2 pin types, harmless). Mainboard ERC is clean.
+- [ ] **U5 exposed pad has no thermal via (mainboard).** It reaches GND only through 0.2 mm B.Cu tracks to pins 3/11/15.
+      A 0.3/0.6 mm via in the pad isn't possible: the gain jumpers JP3–JP6 sit right above it on F.Cu
+      (JP5 pad 1, Net-(JP3-A), would short). The nearest free GND via spot is 2.4 mm away, about where the existing via
+      (176.75, 115.1) already is. Probably fine (class-D losses are a few hundred mW). If U5 runs hot, move JP3–JP6 off
+      the pad and add vias in it.
+- [ ] **J8 microSD part number doesn't agree with itself (not fixed).**
+      - Schematic and PCB fields: Value / `MFR.Part #` = **XKTF-015-G**, `JLCPCB Part #` = **C1121874**.
+      - Footprint `TF-SMD_XKTF-015-N` and 3D model `TF-SMD_XKTF-015-N.step` (fetched for C1121874) carry the **-N** name.
+      - The symbol's library default Datasheet points to a PDF for **XKTF-015-N, C381082**
+        (`datasheet.lcsc.com/...C381082.pdf`, not an LCSC product link).
+      - The instance's own Datasheet field is empty.
+      - To do: check on LCSC which part C1121874 is and whether -G and -N share a footprint. Then make Value, MFR and LCSC
+        agree, and set the Datasheet to `https://www.lcsc.com/product-detail/<C-number>.html`.
 - [ ] U4 (pot, RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins
       with 2 THT pegs, so "SMD" would raise a DRC type mismatch. Pick SMD/THT (or exclude it from the
       position file) depending on whether JLCPCB should place it. Today `--smd-only` CPL exports skip it.

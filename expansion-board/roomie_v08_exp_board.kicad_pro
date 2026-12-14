@@ -305,10 +305,6 @@
   "erc": {
     "erc_exclusions": [
       [
-        "lib_symbol_mismatch|2070100|1066800|339d3dc8-062d-43d6-9e78-a2bfa302fb1a|00000000-0000-0000-0000-000000000000|||",
-        ""
-      ],
-      [
         "pin_to_pin|1549400|1143000|54e7ecc3-391f-4a36-bdb1-e78a998e9c64|baac78b9-bde0-4bde-92cc-bbbb4c79e638|/fcb8b226-d602-4b07-bea1-62d4afc4714b|/fcb8b226-d602-4b07-bea1-62d4afc4714b|/fcb8b226-d602-4b07-bea1-62d4afc4714b",
         ""
       ],

@@ -15,7 +15,7 @@
 		(comment 4 "Source: roomie-hardware repo")
 	)
 	(lib_symbols
-		(symbol "Audio:MAX98357A"
+		(symbol "project-roomie-main:MAX98357A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -403,7 +403,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -12.7 90)
 					(length 2.54)
 					(name "PAD"
@@ -1278,7 +1278,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Micro_SD_Card_Det1"
+		(symbol "project-roomie-main:Micro_SD_Card_Det1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1659,7 +1659,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TC2050"
+		(symbol "project-roomie-main:TC2050"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -2003,10 +2003,10 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin power_in line
 					(at 20.32 -2.54 180)
 					(length 2.54)
-					(name "RTCLK"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2039,10 +2039,10 @@
 						)
 					)
 				)
-				(pin bidirectional line
+				(pin power_in line
 					(at 20.32 2.54 180)
 					(length 2.54)
-					(name "nTRST"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2201,7 +2201,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(symbol "project-roomie-main:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4013,7 +4013,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
+		(symbol "project-roomie-main:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
@@ -11464,7 +11464,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 24.13 166.37 90)
 		(unit 1)
 		(body_style 1)
@@ -12702,7 +12702,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 233.68 100.33 0)
 		(unit 1)
 		(body_style 1)
@@ -14585,7 +14585,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TC2050")
+		(lib_id "project-roomie-main:TC2050")
 		(at 250.19 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -15376,7 +15376,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 278.13 156.21 270)
 		(unit 1)
 		(body_style 1)
@@ -16073,7 +16073,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 24.13 189.23 270)
 		(unit 1)
 		(body_style 1)
@@ -16154,7 +16154,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 27.94 181.61 270)
 		(unit 1)
 		(body_style 1)
@@ -18205,7 +18205,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Micro_SD_Card_Det1")
+		(lib_id "project-roomie-main:Micro_SD_Card_Det1")
 		(at 252.73 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -19109,7 +19109,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 233.68 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -21762,7 +21762,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie-main:SolderJumper_2_Open")
 		(at 27.94 173.99 90)
 		(unit 1)
 		(body_style 1)
@@ -21920,7 +21920,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "project-roomie-main:USB_C_Receptacle_USB2.0_16P")
 		(at 27.94 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -23137,7 +23137,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Audio:MAX98357A")
+		(lib_id "project-roomie-main:MAX98357A")
 		(at 60.96 172.72 0)
 		(unit 1)
 		(body_style 1)

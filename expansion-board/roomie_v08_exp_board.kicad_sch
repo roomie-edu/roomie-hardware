@@ -1106,7 +1106,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
+		(symbol "project-roomie:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4446,7 +4446,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "project-roomie:SolderJumper_2_Open")
 		(at 207.01 106.68 90)
 		(unit 1)
 		(body_style 1)
