@@ -39,7 +39,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588903008272306176"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C269272.html"
 			(at -0.762 14.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -563,7 +563,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588936712352878592"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C470766.html"
 			(at 0.762 11.938 0)
 			(show_name no)
 			(do_not_autoplace no)

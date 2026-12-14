@@ -3045,7 +3045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178161255567360"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1713.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3242,7 +3242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8578255895094087680"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C21189.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7017,7 +7017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178161255567360"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1713.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12565,7 +12565,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178147360378880"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1592.html"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -17674,7 +17674,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705913233424384"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25117.html"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -19694,7 +19694,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706866429190144"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

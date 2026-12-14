@@ -6238,7 +6238,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588903008272306176"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C269272.html"
 				(at -0.762 14.224 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6490,7 +6490,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588936712352878592"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C470766.html"
 				(at 0.762 11.938 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12552,7 +12552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178147360378880"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1592.html"
 			(at 144.78 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -18383,7 +18383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705913233424384"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25117.html"
 			(at 140.97 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -18498,7 +18498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178161255567360"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1713.html"
 			(at 97.79 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -19539,7 +19539,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706866429190144"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C45783.html"
 			(at 162.56 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19720,7 +19720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178161255567360"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1713.html"
 			(at 97.79 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -23712,7 +23712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8578255895094087680"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C21189.html"
 			(at 68.58 31.75 0)
 			(hide yes)
 			(show_name no)

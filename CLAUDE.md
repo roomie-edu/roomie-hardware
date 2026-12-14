@@ -200,8 +200,11 @@ Anything above 26 is new.
 - Datasheet-link cleanup: regex `"https?://jlc-prod-smt\.oss-[^"]*?-(C\d+)\.pdf\?[^"]*"` →
   `"https://www.lcsc.com/product-detail/\1.html"` over `.kicad_sch`, `.kicad_pcb` and `libs/symbols/*.kicad_sym`.
   A second kind, `https://jlcpcb.com/api/file/downloadByFileSystemAccessId/<id>`, carries no C-number, so
-  the regex misses it. Map each one by hand to the part's `JLCPCB Part #` / LCSC field. F1 is fixed; about
-  24 others remain in both boards (schematic, PCB, mainboard symbol lib).
+  the regex misses it. Map each one by hand to the part's `JLCPCB Part #` / LCSC field. All of them were
+  fixed on 2026-12-14 (22 links, 7 IDs): ...3008272306176 = C269272, ...6712352878592 = C470766,
+  ...8147360378880 = C1592, ...8161255567360 = C1713, ...5895094087680 = C21189, ...5913233424384 = C25117,
+  ...6866429190144 = C45783 (mainboard C1, CL21A226MAQNNNE; C1 has no `JLCPCB Part #` field).
+  Check with `grep -rE 'jlcpcb\.com/api/file|aliyuncs|jlc-prod-smt' --include=*.kicad_*` (should be empty).
 - 3D render check: `kicad-cli pcb render --side top|bottom --quality high --zoom N -o out.png board.kicad_pcb`.
 - Helper scripts from this session live in `~/.cache/claude-kicad-review/s/` (that cache may be cleared):
   - `findvia.py` — search clearance-checked via spots.
