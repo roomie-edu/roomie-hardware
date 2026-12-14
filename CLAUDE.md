@@ -214,7 +214,8 @@ Anything above 26 is new.
   the regex misses it. Map each one by hand to the part's `JLCPCB Part #` / LCSC field. All of them were
   fixed on 2026-12-14 (22 links, 7 IDs): ...3008272306176 = C269272, ...6712352878592 = C470766,
   ...8147360378880 = C1592, ...8161255567360 = C1713, ...5895094087680 = C21189, ...5913233424384 = C25117,
-  ...6866429190144 = C45783 (mainboard C1, CL21A226MAQNNNE; C1 has no `JLCPCB Part #` field).
+  ...6866429190144 = C45783 (mainboard C1, CL21A226MAQNNNE; its `JLCPCB Part #` field was missing and was added as C45783
+  in the schematic and PCB).
   Check with `grep -rE 'jlcpcb\.com/api/file|aliyuncs|jlc-prod-smt' --include=*.kicad_*` (should be empty).
 - 3D render check: `kicad-cli pcb render --side top|bottom --quality high --zoom N -o out.png board.kicad_pcb`.
 - Helper scripts from this session live in `~/.cache/claude-kicad-review/s/` (that cache may be cleared):

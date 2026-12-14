@@ -19583,6 +19583,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C45783"
+			(at 162.56 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4bc4d8ea-927f-473d-a5c3-8ef6a955184a")
 		)

@@ -19759,6 +19759,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB Part #" "C45783"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "399381c0-7d37-4f3a-bb7c-07a1e256cac4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/9ff4883b-7625-42ba-964f-ebbf3557b688")
 		(sheetname "/")
