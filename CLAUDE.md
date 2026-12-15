@@ -68,10 +68,10 @@ against the real standoff height).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
-Known DRC baseline with `--severity-all`: **26 items**, all intentional or pre-existing. They are
+Known DRC baseline with `--severity-all`: **25 items**, all intentional or pre-existing. They are
 12 drill_out_of_range (0.2 mm thermal vias), 4 hole_clearance, 3 items_not_allowed (MH2/MH3 in the
-antenna keepout), 5 silk_edge_clearance, 1 silk_over_copper and 1 starved_thermal (J1 shield).
-Anything above 26 is new.
+antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 25 is new.
+(It was 26 until 2026-12-15; the J1 shield's starved_thermal went away with the USB4110 swap.)
 - **GND fixes.**
   - U5 (MAX98357-type amp, TQFN-16): pins 3/11/15 tied to the exposed pad. The exposed pad was
     floating; it now reaches GND through pin 11 and a new via at (176.75, 115.1).
@@ -87,8 +87,7 @@ Anything above 26 is new.
 - **Silkscreen:** 33 reference labels repositioned; 0 silk warnings left.
 - **Left as-is on purpose:**
   - MH2/MH3 inside the antenna keepout (owner says this is fine).
-  - Single spoke on the J1 shield THT pad (kept so it can be hand-soldered).
-  - Already-excluded DRC items: J1 hole clearance, 0.2 mm thermal vias under U1. Confirm with
+  - Already-excluded DRC items: 0.2 mm thermal vias under U1. Confirm with
     the fab that it can drill 0.2 mm on a 2-layer board.
 
 ### Expansion board (DRC: 0 violations, 0 unconnected)
@@ -146,7 +145,7 @@ Anything above 26 is new.
   were moved unchanged into the project libs, and the schematics now point there. Wiring is unchanged (netlists identical).
   **Don't relink them to the stock library or run "Update Symbols from Library" against it**:
   - `SolderJumper_2_Open` (mainboard JP1–JP6, JP8; expansion JP1): older version, pins at ±3.81 mm (stock: ±5.08).
-  - `USB_C_Receptacle_USB2.0_16P` (J1): D+/D−/CC1/CC2 pins rearranged by hand; carries the USB4105 fields.
+  - `USB_C_Receptacle_USB2.0_16P` (J1): D+/D−/CC1/CC2 pins rearranged by hand; carries the USB4105 fields as library defaults (the J1 instance has the USB4110 ones since 2026-12-15).
   - `TC2050` (J2): JTAG pin names/types, wider body, right pins at 20.32 mm (stock: bare passive pins at 7.62).
   - `Micro_SD_Card_Det1` (J8): shield pin numbered `10` (stock: `SH`), which matches footprint pad 10.
 - J2 pins 7 and 9 were renamed RTCLK/nTRST → **GND** (power_in). That matches the ESP-Prog 10-pin JTAG layout the board uses
@@ -209,15 +208,18 @@ Anything above 26 is new.
         - Use "Confirm Parts Placement: Yes" and check U4's position and rotation in the preview. A wrong rotation
           puts the knob inside the board.
         - If JLCPCB refuses the overhang, revert with `mainboard/U4_KNOB_REVERT.md`.
-- [ ] **USB-C J1 vs microSD J8 (mainboard, not fixed yet).** J8 (XKTF-015-N, B.Cu) is already pure SMD, but
-      J1 (GCT USB4105-GF-A, F.Cu) has 4 soldered shield legs (slots at x 164.18/172.82, y 59.92/64.11) and
-      2 NPTH plastic pegs (165.61/171.39, 63.6). All six come out on the bottom **inside J8's body
-      outline**, so J8 can't sit flat on top of the protruding legs and solder, and J1's legs can't be
-      reworked once J8 is fitted. DRC doesn't flag it (no copper clash, the shield is GND). Preferred
-      fix: swap J1 for a USB-C receptacle whose shell has SMD-only tabs and short or no pegs (search
-      LCSC, ideally JLCPCB basic, with a footprint close to USB4105 to limit rerouting). Alternatives:
-      move or rotate J8 off J1's legs (its slot must stay at a board edge, so lots of rerouting), or
-      trim J1's legs flush (hand assembly only). Owner said "not yet" (2026-12-13).
+- [x] **USB-C J1 vs microSD J8: fixed 2026-12-15 by swapping J1 to the SMD-shell GCT USB4110-GF-A.**
+      - Before, the USB4105's 4 THT shield legs and 2 pegs came out on the bottom inside J8's body outline.
+      - New part: LCSC/JLCPCB **C5143397**, Extended, Economic + Standard PCBA, "assembly difficulty: High".
+        Footprint `Connector_USB:USB_C_Receptacle_GCT_USB4110` (stock). Same 16 signal pads and 2 NPTH peg holes as the
+        USB4105, so the USB routing is unchanged. The shell tabs are 4 SMD pads (2.18 × 2.0 mm at ±5.11 mm), set to a solid
+        zone connection. Per the GCT drawing the plastic pegs (Ø0.50) stick out 0.63 mm, so they stay inside the 1.6 mm board.
+      - F1 moved 1.2 mm west to (159.8, 67.5), together with its GND via (now 159.8, 67.8); before, it shorted the left shell
+        tab. GND vias (162.5, 63.5) and (162.1, 60.3) moved to (161.6, 63.5) and (161.6, 60.3): one was inside a shell tab,
+        the other caused a pour neck. The J1 label was re-placed.
+      - 3D: KiCad has no USB4110 model and LCSC/easyeda2kicad has none either. J1 uses the stock USB4105 model (same housing);
+        renders show its THT legs, which the real part doesn't have.
+      - Backups from before the swap: `~/.cache/claude-kicad-review/backup/*.before-usb4110`.
 - [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15); confirm with JLCPCB.** The ALPS RK10J11R0A0H
       (C470766, 14 mm flat thumbwheel on B.Cu) was kept instead of being replaced:
       - U4 moved 2.55 mm south, to (168.5, 124.631). It now uses the project footprint `RES-SMD_RK10J11R0A0H_NoRearPeg`

@@ -21940,7 +21940,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A-120"
+		(property "Value" "USB4110-GF-A"
 			(at 27.94 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21950,7 +21950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4110"
 			(at 31.75 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21961,7 +21961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5143397.html"
 			(at 31.75 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21972,7 +21972,7 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+85℃ 1 16P 48V 5A Black Female Type-C USB 2.0 SMD USB Connectors ROHS"
+		(property "Description" "-40℃~+85℃ 1 48V 5A Black Female Surface Mount, Right Angle Type-C USB 2.0 SMD USB Connectors ROHS"
 			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21994,7 +21994,7 @@
 				)
 			)
 		)
-		(property "MFR.Part #" "USB4105-GF-A-120 "
+		(property "MFR.Part #" "USB4110-GF-A"
 			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -22005,7 +22005,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C5184243"
+		(property "JLCPCB Part #" "C5143397"
 			(at 27.94 59.69 0)
 			(hide yes)
 			(show_name no)
