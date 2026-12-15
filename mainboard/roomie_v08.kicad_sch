@@ -9,7 +9,7 @@
 		(date "2026-12-13")
 		(rev "A")
 		(company "Patrick Gerling (layout) / Dominik Weber")
-		(comment 1 "ESP32-S3-WROOM-1 mainboard, 2 layers, 1.6 mm, 42 x 72 mm")
+		(comment 1 "ESP32-S3-WROOM-1 mainboard, 2 layers, 1.6 mm, 42 x 72.5 mm")
 		(comment 2 "J6: 12-pin 0.5 mm FFC to expansion board (type A, same-side contacts)")
 		(comment 3 "Expansion board stacks ~20 mm above the bottom mounting-hole pair")
 		(comment 4 "Source: roomie-hardware repo")
@@ -23825,7 +23825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project-roomie-main:RES-SMD_RK10J11R0A0H"
+		(property "Footprint" "project-roomie-main:RES-SMD_RK10J11R0A0H_NoRearPeg"
 			(at 146.812 165.608 0)
 			(hide yes)
 			(show_name no)

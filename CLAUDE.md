@@ -19,7 +19,7 @@ Git rules (owner's wishes):
 
 | Path | What it is |
 |---|---|
-| `mainboard/roomie_v08.kicad_{pro,sch,pcb}` | Mainboard project. `NOTES.txt` = original to-do notes (German). |
+| `mainboard/roomie_v08.kicad_{pro,sch,pcb}` | Mainboard project. `NOTES.txt` = original to-do notes (German). `U4_KNOB_REVERT.md` = U4 position before the 2026-12-15 shift. |
 | `expansion-board/roomie_v08_exp_board.kicad_{pro,sch,pcb}` | Expansion board project. |
 | `expansion-board/jlcpcb/` | JLCPCB order outputs (Gerber zip, BOM, CPL, ordering notes). |
 | `*/libs/` | Project-local symbol/footprint libs, loaded via `${KIPRJMOD}/libs/...` (`project-roomie-main` / `project-roomie`). |
@@ -48,7 +48,7 @@ or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roo
 
 ## Board facts
 
-**Mainboard:** 42 × 72 mm, 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
+**Mainboard:** 42 × 72.5 mm (72 mm until 2026-12-15), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
 antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
 (6, 11) MH1, (36, 11) MH2, (36, 61) MH3, (6, 61) MH4 mm, numbered clockwise from top left (USB-C at the
 top, seen from F). They are board-only footprints, not in the schematic; renamed 2026-12-13, the old names were
@@ -197,9 +197,18 @@ Anything above 26 is new.
       - The instance's own Datasheet field is empty.
       - To do: check on LCSC which part C1121874 is and whether -G and -N share a footprint. Then make Value, MFR and LCSC
         agree, and set the Datasheet to `https://www.lcsc.com/product-detail/<C-number>.html`.
-- [ ] U4 (pot, RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins
-      with 2 THT pegs, so "SMD" would raise a DRC type mismatch. Pick SMD/THT (or exclude it from the
-      position file) depending on whether JLCPCB should place it. Today `--smd-only` CPL exports skip it.
+- [ ] **Mainboard assembly files: U4 (pot) is missing from the placement file. Fix this when creating them.**
+      - U4 (RES-SMD_RK10J11R0A0H_NoRearPeg) has no footprint type in the board or library: it mixes SMD pins with a
+        THT peg. So a `--smd-only` CPL export silently drops it, and JLCPCB would not place the pot at all.
+      - It is a reflow part (C470766, Extended, in stock at JLCPCB on 2026-12-15) and JLCPCB should place it.
+      - Fix: export the CPL without `--smd-only` (then drop real THT parts by hand), or set U4 to SMD and accept
+        the one DRC footprint-type warning for its peg hole. Either way, check that U4 is in the CPL and the BOM.
+      - Order notes for the mainboard:
+        - Edge rails on the **two long sides only** (left/right). A rail on the bottom edge would clash with the
+          overhanging knob and rear peg.
+        - Use "Confirm Parts Placement: Yes" and check U4's position and rotation in the preview. A wrong rotation
+          puts the knob inside the board.
+        - If JLCPCB refuses the overhang, revert with `mainboard/U4_KNOB_REVERT.md`.
 - [ ] **USB-C J1 vs microSD J8 (mainboard, not fixed yet).** J8 (XKTF-015-N, B.Cu) is already pure SMD, but
       J1 (GCT USB4105-GF-A, F.Cu) has 4 soldered shield legs (slots at x 164.18/172.82, y 59.92/64.11) and
       2 NPTH plastic pegs (165.61/171.39, 63.6). All six come out on the bottom **inside J8's body
@@ -209,17 +218,24 @@ Anything above 26 is new.
       LCSC, ideally JLCPCB basic, with a footprint close to USB4105 to limit rerouting). Alternatives:
       move or rotate J8 off J1's legs (its slot must stay at a board edge, so lots of rerouting), or
       trim J1's legs flush (hand assembly only). Owner said "not yet" (2026-12-13).
-- [ ] **Potentiometer U4 must be replaced (mainboard, not started).** The ALPS RK10J11R0A0H (C470766, flat
-      14 mm thumbwheel on B.Cu, centre about 5.5 mm inside the bottom edge) sticks out only about 1.6 mm past
-      the board edge. Requirement from the owner (2026-12-13): the housing's outer face is 15 mm from
-      the mounting-hole centre line (y = 119), so at y = 134. The wall is 3 mm thick (y 131–134), and the
-      wheel must stick out 1–2 mm beyond it, so to y = 135–136, i.e. **5–6 mm past the board edge**
-      (y = 130). Moving the RK10J out that far puts its side GND tabs (pad 6) and rear peg (pad 7)
-      off the board, and the 16 mm wheel variant gains only 1 mm, so the owner prefers a different part.
-      Candidates to evaluate: an upright thumbwheel at the board edge (trimmer with a press-on wheel, e.g.
-      Piher PT10/PT15, ACP CA9/CA14; usually THT, about 15 mm tall, so check the space on that side and the
-      expansion board above if on F), or a right-angle pot with a shaft plus a wheel. A quick LCSC search
-      found no fitting SMD part. Fallback: a board tongue under the pot.
+- [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15); confirm with JLCPCB.** The ALPS RK10J11R0A0H
+      (C470766, 14 mm flat thumbwheel on B.Cu) was kept instead of being replaced:
+      - U4 moved 2.55 mm south, to (168.5, 124.631). It now uses the project footprint `RES-SMD_RK10J11R0A0H_NoRearPeg`
+        (the rear frame-peg hole is removed; the peg hangs off the board). The bottom edge moved from y 130.0 to **130.5**
+        (board now 42 × 72.5 mm), and the GND pours were extended. Four GND vias moved; J6 pins 1/3 now reach GND
+        through an F.Cu track to a via at (163.4, 117.45).
+      - All old values and the revert path are in `mainboard/U4_KNOB_REVERT.md`. Revert if JLCPCB won't assemble
+        a part that overhangs the edge.
+      - Housing (Hammond 1556B, measured in `../../housing/cad/1556BBK.stp`): the board sits on the box's PCB bosses,
+        22.0 mm below the rim, B side towards the floor. The wall is 2.5 mm thick with a 2° draft. At board height its
+        inner face is at y 130.73–130.79 and its outer face at y 133.2 (**not** 131/134, which hold only at the rim).
+        The knob (23.5–24.5 mm below the rim) sits where the box's bottom edge rounds over, where the outer face is at
+        y 133.14–132.56. The knob edge is now at y 134.07, so it sticks out 0.93–1.51 mm. The limit is the 0.25 mm
+        edge clearance of the side tabs (pad 6).
+      - The wall needs a slot about 15 mm wide for the knob, from about 21.3 to 25 mm below the rim. The rear peg
+        (tip at about y 131.2–131.4, frame bend to 132.1) has to fit into the same slot. It can't serve as an end stop:
+        it sits 2.7 mm behind the knob edge.
+      - Not checked yet: the pot body outline against the box's inner corner curve (check in 3D or with a print).
 - [ ] **Expansion GND pour vs. ESP32 antenna keepout (left as-is on purpose, 2026-12-14).** Measured with the
       expansion board stacked (J6 over J6, offset exp → main = +10.85, +4.043 mm):
       - Antenna (module end) in mainboard coordinates: x 183.1–189.1, y 86–104. U1's footprint keepout: x ≥ 183.1, y 71–119.
