@@ -26,6 +26,7 @@ Git rules (owner's wishes):
 
 Outside the repo (in `../`, not committed):
 - `../_old/`: old project copies (IW, PG, PG-new, PG-fix as it was, v0_8). Reference only.
+- `../../housing/fit/`: FreeCAD fit check of both boards in the housing (see "Housing" under Open points).
 - `../all_datasheets/`: datasheets. **Never commit datasheets** (the repo may be public; `.gitignore` blocks `*.pdf`).
 - `../libs/`: raw EasyEDA/vendor part downloads (.elibz etc.) the project libs were imported from. Not referenced by the projects.
 
@@ -58,12 +59,13 @@ MH3/MH2/MH4/MH4 (one duplicate). Their labels sit diagonally next to each hole. 
 Mic MK1 (ICS-43434, bottom port, hole through PCB) on B.Cu, J6 FPC on B.Cu at (154.0, 110.484).
 Mounting holes MH3 (142.65, 114.957) and MH4 (172.65, 114.957), i.e. relative (6, 11) and (36, 11).
 
-**Stack:** the expansion board sits about 2 cm above the mainboard's *bottom* hole pair (the end
-away from USB-C), not rotated, component side (B) facing down. The two J6 connectors are then
+**Stack:** the expansion board sits 21.3 mm above the mainboard's *bottom* hole pair (the end
+away from USB-C), not rotated, component side (B) facing down. That gap comes from the housing: the mainboard
+sits on the shallow part's PCB bosses, the expansion board's F side on the deep part's bosses (see Open points). The two J6 connectors are then
 directly above each other (within 0.01 mm) and face the same way. Mainboard pin N lands on
 expansion pin 13−N, which matches both schematics (checked for every signal). Use a U-loop
 FFC with contacts on the **same side** at both ends ("type A"), about 35–40 mm long (verify
-against the real standoff height).
+with a real cable at the 21.3 mm gap).
 
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
@@ -228,16 +230,51 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
         through an F.Cu track to a via at (163.4, 117.45).
       - All old values and the revert path are in `mainboard/U4_KNOB_REVERT.md`. Revert if JLCPCB won't assemble
         a part that overhangs the edge.
-      - Housing (Hammond 1556B, measured in `../../housing/cad/1556BBK.stp`): the board sits on the box's PCB bosses,
-        22.0 mm below the rim, B side towards the floor. The wall is 2.5 mm thick with a 2° draft. At board height its
-        inner face is at y 130.73–130.79 and its outer face at y 133.2 (**not** 131/134, which hold only at the rim).
-        The knob (23.5–24.5 mm below the rim) sits where the box's bottom edge rounds over, where the outer face is at
-        y 133.14–132.56. The knob edge is now at y 134.07, so it sticks out 0.93–1.51 mm. The limit is the 0.25 mm
-        edge clearance of the side tabs (pad 6).
-      - The wall needs a slot about 15 mm wide for the knob, from about 21.3 to 25 mm below the rim. The rear peg
-        (tip at about y 131.2–131.4, frame bend to 132.1) has to fit into the same slot. It can't serve as an end stop:
-        it sits 2.7 mm behind the knob edge.
-      - Not checked yet: the pot body outline against the box's inner corner curve (check in 3D or with a print).
+      - The wheel now sits just under the rim of the housing's shallow part and sticks out only about 0.2 mm
+        (see "Housing" below). The knob position was planned for the deep part, before the mounting was swapped.
+      - Not checked yet: the real pot against the slot (check with a print).
+- [ ] **Housing: Hammond 1556B, fit check in FreeCAD (2026-12-15; no cutouts modelled or built yet).**
+      - **Mounting (owner's decision):** the mainboard sits in the **shallow part** (Hammond calls it "1556B Bottom",
+        15 mm; called *Base* in the fit model), B side down on its 4 PCB bosses (30 × 50 mm pattern, same as the
+        mainboard holes). The expansion board sits in the **deep part** ("1556B TOP", 30 mm; *Lid* in the model), F side
+        screwed against its bosses, B side (mic) facing down to the mainboard. Gap mainboard F → expansion B = **21.3 mm**.
+      - **Fit model:** `../../housing/fit/` (outside the repo). `roomie_fit.py` places both board STEPs in
+        `../../housing/cad/1556BBK.stp`, computes every part's overlap with or distance to the housing, and writes
+        `fit_report.txt` and `roomie_fit.FCStd` (about 80 s). Run it as a FreeCAD macro, or headless:
+        `~/Desktop/FreeCAD.AppImage freecadcmd -c "exec(open('<path>/roomie_fit.py').read())"`.
+        After a board change, re-export (`kicad-cli pcb export step --force --subst-models --user-origin 0x0mm`) and
+        rebuild `refs_*.json` (`~/.cache/claude-kicad-review/fc_refs.py`). Report heights are "h", mm above the shallow
+        part's outer floor.
+      - **Heights (h):** shallow part inner floor 2.5, bosses 12.5, rim 15. Mainboard B 12.5, F 14.1. Expansion F on
+        the deep part's bosses at 37.0; deep part inner ceiling 42.5. Housing centre = mainboard (168.5, 94).
+      - **Shallow part's wall** (2.5 mm, 2° draft) at board height: inner face 37.38 mm from the centre (board y 131.38
+        south, 56.62 north), outer face 39.88 (y 133.88 / 54.12). The mainboard has 0.88 mm of play to the south wall and
+        1.38 mm to the north wall.
+      - **Results (`fit_report.txt`, 2026-12-15):**
+        - U4 wheel into the south wall (21.9 mm³) at h 10.4–12.6, x 163–174. Expected: there's no slot yet.
+        - Expansion U2 (LED, F side) grazes the deep part's boss under expansion MH3 (0.009 mm³). Check this with
+          the real part; if needed, move U2 about 0.5 mm away from MH3.
+        - R7 is 0.375 mm from the shallow part's MH4 boss. Nothing else is within 0.5 mm.
+      - **Wheel (U4):** cut a **notch open from the rim**, about 15 mm wide, down to h about 10 (5 mm deep). The rear peg
+        uses the same notch, and the deep part closes it on top. The board can then simply be dropped in.
+        The wheel edge (y 134.07) is only about **0.2 mm** past the outer face (y 133.88), probably too little for a thumb.
+        To fix: move the south board edge to about 131.2 (0.18 mm left to the wall) and move U4 the same 0.7 mm, which
+        gives about 0.9 mm. More than that needs a different knob or a recessed wall around the notch. Not done yet.
+      - **USB J1:** J1 is on F at h 14.1–17.4, so it sits across the joint between the two parts (rim at 15). Its front is
+        at y 57.27, more than 0.5 mm from the walls. The GCT mating drawing needs at least 1.85 mm from the receptacle
+        face to the plug overmold, so the plug face ends up at y ≈ 55.4, inside the wall. Cut an **overmold-sized
+        opening of about 13 × 7.2 mm**, centred on the receptacle (h ≈ 15.7), split between the two parts. The USB-C spec,
+        from memory, limits the overmold to 12.35 × 6.5 mm.
+      - **microSD J8:** J8 is on B at h about 10.5–12.5, its front at y about 58.5, about 1.9 mm behind the north wall.
+        It needs a card slot opening in the shallow part's wall below the USB opening, about 16.5 mm wide (J8's body).
+        J8's real height (1.8–2.0 mm per drawing; its 3D model is 1.45 mm) no longer matters.
+      - **SD card and USB cable at the same time: OK.** Locked, the card sticks out about 2.5 mm past J8's front
+        (y ≈ 56.0, inside the wall), about 5.6 mm when ejected (XKB drawing, labels unclear). The plug's lower edge
+        stays above the card. With a plug in, the card can't be ejected, which the owner accepts. Without a cable,
+        ejecting the recessed card needs a fingernail or a pen tip.
+      - **Microphone:** MK1's sound hole goes through the expansion board to its F side, which faces the deep part's
+        closed end about 5.5 mm away. The deep part probably needs a sound hole above MK1.
+      - To do: model the openings as pockets in the fit model and rerun it.
 - [ ] **Expansion GND pour vs. ESP32 antenna keepout (left as-is on purpose, 2026-12-14).** Measured with the
       expansion board stacked (J6 over J6, offset exp → main = +10.85, +4.043 mm):
       - Antenna (module end) in mainboard coordinates: x 183.1–189.1, y 86–104. U1's footprint keepout: x ≥ 183.1, y 71–119.
@@ -247,7 +284,7 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
         about 2 cm above it, roughly 20 mm away in a straight line. DRC can't see it (separate boards).
       - Decision: leave it and test Wi-Fi range on the first boards. If range is weak, add a no-copper area on both
         layers of the expansion board over that corner (check MH4's GND stays connected, then DRC and regenerate
-        `jlcpcb/`). It gets worse if the real standoff height ends up well below 2 cm.
+        `jlcpcb/`). The housing fixes the gap at 21.3 mm (see "Housing").
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
 
 ## Tooling notes (for Claude)
