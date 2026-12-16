@@ -71,8 +71,11 @@ with a real cable at the 21.3 mm gap).
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
 Known DRC baseline with `--severity-all`: **13 items**, all intentional or pre-existing. They are
-4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock footprint), 3 items_not_allowed (MH2/MH3 in the
-antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 13 is new.
+4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock GCT footprint, 6 µm short; harmless), 3 items_not_allowed (MH2/MH3 in the
+antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper (silk the fab clips anyway). Anything above 13 is new.
+All except the 4 hole_clearance items are excluded in `.kicad_pro` (2026-12-17). The owner wants those 4 excluded too, but that
+has to be done in the KiCad GUI and saved: exclusion keys contain the exact collision point, which kicad-cli doesn't report.
+KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit them while it's open (check for `~*.lck`).
 (It was 26 until 2026-12-15, when the J1 shield's starved_thermal went away with the USB4110 swap, and 25 until
 2026-12-17, when the board's minimum through-hole went from 0.3 to 0.2 mm and the 12 drill_out_of_range items went away.)
 - **GND fixes.**
@@ -232,6 +235,8 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 1
       - Backups from before the swap: `~/.cache/claude-kicad-review/backup/*.before-usb4110`.
 - [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15; knob tab 2026-12-16); confirm with JLCPCB.** The ALPS RK10J11R0A0H
       (C470766, 14 mm flat thumbwheel on B.Cu) was kept instead of being replaced:
+      - **Owner is still not happy with the knob pot (2026-12-17).** The knob tab is in, but the U4 solution as a whole is
+        not settled. Revisit it before ordering; options include a different pot or knob, or a recessed wall around the notch.
       - **Knob tab (2026-12-16, owner's idea):** the south edge has a tab only where U4 sits: x 160.8–176.2 (15.4 mm; the
         side tabs, pad 6, span 14.4 mm, so this leaves 0.5 mm copper-to-edge), from y 130.5 to **133.6**, corners R 1 mm.
         U4 is back on the full footprint `RES-SMD_RK10J11R0A0H` (both frame pegs) and moved another 1.07 mm south, to
