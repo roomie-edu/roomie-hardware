@@ -146,7 +146,11 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
 - The 10 `lib_symbol_mismatch` ERC warnings were stock KiCad symbols that differ from today's library. They
   were moved unchanged into the project libs, and the schematics now point there. Wiring is unchanged (netlists identical).
   **Don't relink them to the stock library or run "Update Symbols from Library" against it**:
-  - `SolderJumper_2_Open` (mainboard JP1–JP6, JP8; expansion JP1): older version, pins at ±3.81 mm (stock: ±5.08).
+  - `SolderJumper_2_Open` (mainboard JP3–JP6, JP8; expansion JP1): older version, pins at ±3.81 mm (stock: ±5.08).
+  - `SolderJumper_2_Bridged` (mainboard JP1/JP2, USB D−/D+, **normally closed**; 2026-12-17): a copy of the project's
+    `SolderJumper_2_Open` with the stock bridge bar added, same ±3.81 mm pins. Footprint: stock
+    `Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm` (copper bar between the pads, net tie, so DRC accepts it).
+    Cut the bar to open the jumper.
   - `USB_C_Receptacle_USB2.0_16P` (J1): D+/D−/CC1/CC2 pins rearranged by hand; carries the USB4105 fields as library defaults (the J1 instance has the USB4110 ones since 2026-12-15).
   - `TC2050` (J2): JTAG pin names/types, wider body, right pins at 20.32 mm (stock: bare passive pins at 7.62).
   - `Micro_SD_Card_Det1` (J8): shield pin numbered `10` (stock: `SH`), which matches footprint pad 10.
