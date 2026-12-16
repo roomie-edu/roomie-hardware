@@ -73,9 +73,11 @@ with a real cable at the 21.3 mm gap).
 Known DRC baseline with `--severity-all`: **13 items**, all intentional or pre-existing. They are
 4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock GCT footprint, 6 µm short; harmless), 3 items_not_allowed (MH2/MH3 in the
 antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper (silk the fab clips anyway). Anything above 13 is new.
-All except the 4 hole_clearance items are excluded in `.kicad_pro` (2026-12-17). The owner wants those 4 excluded too, but that
-has to be done in the KiCad GUI and saved: exclusion keys contain the exact collision point, which kicad-cli doesn't report.
-KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit them while it's open (check for `~*.lck`).
+All 13 are excluded in `.kicad_pro` (2026-12-17), so DRC shows only excluded items; anything not excluded is new.
+Exclusion keys are `type|x_nm|y_nm|uuidA|uuidB`, with the marker's exact collision point, which kicad-cli doesn't report
+(the item positions it prints are different). For the J1 hole_clearance items the point is the pad's rounded-corner centre
+(165.45 / 171.55, 64.255), pad UUID first. To add one from outside KiCad: put candidate keys in, rerun DRC, keep the one that
+matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit them while it's open (check for `~*.lck`).
 (It was 26 until 2026-12-15, when the J1 shield's starved_thermal went away with the USB4110 swap, and 25 until
 2026-12-17, when the board's minimum through-hole went from 0.3 to 0.2 mm and the 12 drill_out_of_range items went away.)
 - **GND fixes.**
