@@ -70,10 +70,11 @@ with a real cable at the 21.3 mm gap).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
-Known DRC baseline with `--severity-all`: **25 items**, all intentional or pre-existing. They are
-12 drill_out_of_range (0.2 mm thermal vias), 4 hole_clearance, 3 items_not_allowed (MH2/MH3 in the
-antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 25 is new.
-(It was 26 until 2026-12-15; the J1 shield's starved_thermal went away with the USB4110 swap.)
+Known DRC baseline with `--severity-all`: **13 items**, all intentional or pre-existing. They are
+4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock footprint), 3 items_not_allowed (MH2/MH3 in the
+antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 13 is new.
+(It was 26 until 2026-12-15, when the J1 shield's starved_thermal went away with the USB4110 swap, and 25 until
+2026-12-17, when the board's minimum through-hole went from 0.3 to 0.2 mm and the 12 drill_out_of_range items went away.)
 - **GND fixes.**
   - U5 (MAX98357-type amp, TQFN-16): pins 3/11/15 tied to the exposed pad. The exposed pad was
     floating; it now reaches GND through pin 11 and a new via at (176.75, 115.1).
@@ -89,8 +90,11 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
 - **Silkscreen:** 33 reference labels repositioned; 0 silk warnings left.
 - **Left as-is on purpose:**
   - MH2/MH3 inside the antenna keepout (owner says this is fine).
-  - Already-excluded DRC items: 0.2 mm thermal vias under U1. Confirm with
-    the fab that it can drill 0.2 mm on a 2-layer board.
+  - The 12 thermal vias in U1's ground pad (stock footprint): 0.2 mm drill, 0.6 mm pad. JLCPCB's capabilities page
+    (checked 2026-12-17) allows 0.15 mm holes / 0.25 mm vias on 2-layer boards. A 0.2 mm hole costs extra only with a via
+    diameter below 0.45 mm, so the standard via option applies. The annular ring of 0.2 mm is above JLCPCB's 0.18 mm
+    minimum but below its 0.25 mm recommendation. An older help-centre answer still says 0.3 mm for 2-layer boards; it's
+    outdated. The board's minimum through-hole is now 0.2 mm, and the stale drill_out_of_range exclusions were removed.
 
 ### Expansion board (DRC: 0 violations, 0 unconnected)
 - **Test points.** TP5 (SD), TP6 (WS) and TP7 (CLK) were placed off the board; all three are now
