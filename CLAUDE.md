@@ -49,7 +49,7 @@ or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roo
 
 ## Board facts
 
-**Mainboard:** 42 × 72.5 mm (72 mm until 2026-12-15), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
+**Mainboard:** 42 × 72.5 mm (72 mm until 2026-12-15) plus a 15.4 × 3.1 mm knob tab on the south edge (x 160.8–176.2, to y 133.6; since 2026-12-16), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
 antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
 (6, 11) MH1, (36, 11) MH2, (36, 61) MH3, (6, 61) MH4 mm, numbered clockwise from top left (USB-C at the
 top, seen from F). They are board-only footprints, not in the schematic; renamed 2026-12-13, the old names were
@@ -199,14 +199,14 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
       - To do: check on LCSC which part C1121874 is and whether -G and -N share a footprint. Then make Value, MFR and LCSC
         agree, and set the Datasheet to `https://www.lcsc.com/product-detail/<C-number>.html`.
 - [ ] **Mainboard assembly files: U4 (pot) is missing from the placement file. Fix this when creating them.**
-      - U4 (RES-SMD_RK10J11R0A0H_NoRearPeg) has no footprint type in the board or library: it mixes SMD pins with a
+      - U4 (RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins with a
         THT peg. So a `--smd-only` CPL export silently drops it, and JLCPCB would not place the pot at all.
       - It is a reflow part (C470766, Extended, in stock at JLCPCB on 2026-12-15) and JLCPCB should place it.
       - Fix: export the CPL without `--smd-only` (then drop real THT parts by hand), or set U4 to SMD and accept
         the one DRC footprint-type warning for its peg hole. Either way, check that U4 is in the CPL and the BOM.
       - Order notes for the mainboard:
         - Edge rails on the **two long sides only** (left/right). A rail on the bottom edge would clash with the
-          overhanging knob and rear peg.
+          overhanging knob and the knob tab.
         - Use "Confirm Parts Placement: Yes" and check U4's position and rotation in the preview. A wrong rotation
           puts the knob inside the board.
         - If JLCPCB refuses the overhang, revert with `mainboard/U4_KNOB_REVERT.md`.
@@ -222,8 +222,17 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
       - 3D: KiCad has no USB4110 model and LCSC/easyeda2kicad has none either. J1 uses the stock USB4105 model (same housing);
         renders show its THT legs, which the real part doesn't have.
       - Backups from before the swap: `~/.cache/claude-kicad-review/backup/*.before-usb4110`.
-- [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15); confirm with JLCPCB.** The ALPS RK10J11R0A0H
+- [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15; knob tab 2026-12-16); confirm with JLCPCB.** The ALPS RK10J11R0A0H
       (C470766, 14 mm flat thumbwheel on B.Cu) was kept instead of being replaced:
+      - **Knob tab (2026-12-16, owner's idea):** the south edge has a tab only where U4 sits: x 160.8–176.2 (15.4 mm; the
+        side tabs, pad 6, span 14.4 mm, so this leaves 0.5 mm copper-to-edge), from y 130.5 to **133.6**, corners R 1 mm.
+        U4 is back on the full footprint `RES-SMD_RK10J11R0A0H` (both frame pegs) and moved another 1.07 mm south, to
+        **(168.5, 125.7)**: rear peg hole at y 132.3 (0.75 mm of board left past its drill), pad 6 on the tab, wheel edge
+        y 135.14, about **1.3 mm** past the outer wall face (was 0.2). The tab ends 0.28 mm inside the outer face, so it sits
+        in the knob notch. The pad 2/3 tracks were lengthened to the new pad row (y 119.1), the GND via (168.5, 124.0) was
+        removed (the front peg sits there now), and the GND zone outlines go to y 134.5. Backups:
+        `~/.cache/claude-kicad-review/backup/*.before-nose`. The `_NoRearPeg` footprint is still in the library but unused.
+        The history below is from 2026-12-15:
       - U4 moved 2.55 mm south, to (168.5, 124.631). It now uses the project footprint `RES-SMD_RK10J11R0A0H_NoRearPeg`
         (the rear frame-peg hole is removed; the peg hangs off the board). The bottom edge moved from y 130.0 to **130.5**
         (board now 42 × 72.5 mm), and the GND pours were extended. Four GND vias moved; J6 pins 1/3 now reach GND
@@ -255,11 +264,10 @@ antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper. Anything above 2
         - Expansion U2 (LED, F side) grazes the deep part's boss under expansion MH3 (0.009 mm³). Check this with
           the real part; if needed, move U2 about 0.5 mm away from MH3.
         - R7 is 0.375 mm from the shallow part's MH4 boss. Nothing else is within 0.5 mm.
-      - **Wheel (U4):** cut a **notch open from the rim**, about 15 mm wide, down to h about 10 (5 mm deep). The rear peg
-        uses the same notch, and the deep part closes it on top. The board can then simply be dropped in.
-        The wheel edge (y 134.07) is only about **0.2 mm** past the outer face (y 133.88), probably too little for a thumb.
-        To fix: move the south board edge to about 131.2 (0.18 mm left to the wall) and move U4 the same 0.7 mm, which
-        gives about 0.9 mm. More than that needs a different knob or a recessed wall around the notch. Not done yet.
+      - **Wheel (U4):** cut a **notch open from the rim**, about 16.5 mm wide (wheel 14 mm, knob tab 15.4 mm), down to
+        h about 10 (5 mm deep). The knob tab sits in the same notch, and the deep part closes it on top. The board can
+        then simply be dropped in. Since the knob tab (2026-12-16) the wheel edge is at y 135.14, about 1.3 mm past the outer
+        face (y 133.88); it was 0.2 mm before. The fit report above predates the tab: rerun it.
       - **USB J1:** J1 is on F at h 14.1–17.4, so it sits across the joint between the two parts (rim at 15). Its front is
         at y 57.27, more than 0.5 mm from the walls. The GCT mating drawing needs at least 1.85 mm from the receptacle
         face to the plug overmold, so the plug face ends up at y ≈ 55.4, inside the wall. Cut an **overmold-sized

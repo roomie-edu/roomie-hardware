@@ -1,5 +1,11 @@
 # U4 (volume thumbwheel): position before the 2026-12-15 shift
 
+**Update 2026-12-16 (knob tab):** U4 moved again, to (168.5, 125.7), back on the full footprint
+`RES-SMD_RK10J11R0A0H`, and the south edge got a 15.4 × 3.1 mm tab (x 160.8–176.2, to y 133.6). The GND
+via (168.5, 124.0) from the table below is gone, and the pad 2/3 tracks now end at y 119.1. To undo only the tab, restore
+`~/.cache/claude-kicad-review/backup/roomie_v08.kicad_{pcb,sch}.before-nose` or the commit before it. The values below
+are for undoing both shifts.
+
 Keep this until JLCPCB has confirmed that the shifted pot can be assembled. If they refuse
 (e.g. because the knob and the rear frame peg overhang the board edge), restore the values below.
 
