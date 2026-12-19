@@ -33,7 +33,7 @@ Outside the repo (in `../`, not committed):
 3D models for the EasyEDA-imported parts live in each board's `EASYEDA_MODELS/` (committed;
 `.gitignore` re-allows `*.step` only there). Fetched 2026-12-13 with
 `uvx easyeda2kicad --3d --lcsc_id=<C-number> --output <dir>/m` (v1.0.1), STEP files only.
-Mainboard: C88360 (J6 FH12), C269272 (U7/U8 keys), C42372553 (J3), C1121874 (J8 microSD), C470766 (U4 pot),
+Mainboard: C88360 (J6 FH12), C269272 (U7/U8 keys), C42372553 (J3), C1121874 (J8 microSD), C470643 (U4 pot),
 C7542972 (F1 PTC fuse; KiCad's stock library has no 1812 fuse model).
 Expansion: C88360 (J6), C4154873 (U2 WS2812B), C7484 (U1 SOT-23-5). Alignment checked in 3D renders.
 These are EasyEDA/LCSC models with no explicit redistribution licence.
@@ -49,7 +49,7 @@ or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roo
 
 ## Board facts
 
-**Mainboard:** 42 × 72.5 mm (72 mm until 2026-12-15) plus a 15.4 × 3.1 mm knob tab on the south edge (x 160.8–176.2, to y 133.6; since 2026-12-16), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
+**Mainboard:** 42 × 73 mm (72 until 2026-12-15, 72.5 until 2026-12-19; the knob tab of 2026-12-16 is gone), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
 antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
 (6, 11) MH1, (36, 11) MH2, (36, 61) MH3, (6, 61) MH4 mm, numbered clockwise from top left (USB-C at the
 top, seen from F). They are board-only footprints, not in the schematic; renamed 2026-12-13, the old names were
@@ -70,10 +70,10 @@ with a real cable at the 21.3 mm gap).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
-Known DRC baseline with `--severity-all`: **13 items**, all intentional or pre-existing. They are
+Known DRC baseline with `--severity-all`: **12 items**, all intentional or pre-existing. They are
 4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock GCT footprint, 6 µm short; harmless), 3 items_not_allowed (MH2/MH3 in the
-antenna keepout), 5 silk_edge_clearance and 1 silk_over_copper (silk the fab clips anyway). Anything above 13 is new.
-All 13 are excluded in `.kicad_pro` (2026-12-17), so DRC shows only excluded items; anything not excluded is new.
+antenna keepout), 4 silk_edge_clearance and 1 silk_over_copper (silk the fab clips anyway). Anything above 12 is new (13 until 2026-12-19, when the knob tab's silk item went away).
+All 12 are excluded in `.kicad_pro` (2026-12-17), so DRC shows only excluded items; anything not excluded is new.
 Exclusion keys are `type|x_nm|y_nm|uuidA|uuidB`, with the marker's exact collision point, which kicad-cli doesn't report
 (the item positions it prints are different). For the J1 hole_clearance items the point is the pad's rounded-corner centre
 (165.45 / 171.55, 64.255), pad UUID first. To add one from outside KiCad: put candidate keys in, rerun DRC, keep the one that
@@ -211,18 +211,11 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
       - The instance's own Datasheet field is empty.
       - To do: check on LCSC which part C1121874 is and whether -G and -N share a footprint. Then make Value, MFR and LCSC
         agree, and set the Datasheet to `https://www.lcsc.com/product-detail/<C-number>.html`.
-- [ ] **Mainboard assembly files: U4 (pot) is missing from the placement file. Fix this when creating them.**
-      - U4 (RES-SMD_RK10J11R0A0H) has no footprint type in the board or library: it mixes SMD pins with a
-        THT peg. So a `--smd-only` CPL export silently drops it, and JLCPCB would not place the pot at all.
-      - It is a reflow part (C470766, Extended, in stock at JLCPCB on 2026-12-15) and JLCPCB should place it.
-      - Fix: export the CPL without `--smd-only` (then drop real THT parts by hand), or set U4 to SMD and accept
-        the one DRC footprint-type warning for its peg hole. Either way, check that U4 is in the CPL and the BOM.
-      - Order notes for the mainboard:
-        - Edge rails on the **two long sides only** (left/right). A rail on the bottom edge would clash with the
-          overhanging knob and the knob tab.
-        - Use "Confirm Parts Placement: Yes" and check U4's position and rotation in the preview. A wrong rotation
-          puts the knob inside the board.
-        - If JLCPCB refuses the overhang, revert with `mainboard/U4_KNOB_REVERT.md`.
+- [ ] **Mainboard assembly files: U4 (pot) is a through-hole part on B.Cu (since 2026-12-19).**
+      - C470643 at JLCPCB (page checked 2026-12-19): Extended, Economic + Standard PCBA, assembly type wave soldering. Stock not
+        confirmed.
+      - **Owner's decision (2026-12-19): hand-solder U4** (5 pins + 2 frame tabs, from the F side). Leave it out of the JLCPCB BOM
+        and CPL (a `--smd-only` CPL export already does). Order the pot separately.
 - [x] **USB-C J1 vs microSD J8: fixed 2026-12-15 by swapping J1 to the SMD-shell GCT USB4110-GF-A.**
       - Before, the USB4105's 4 THT shield legs and 2 pegs came out on the bottom inside J8's body outline.
       - New part: LCSC/JLCPCB **C5143397**, Extended, Economic + Standard PCBA, "assembly difficulty: High".
@@ -235,28 +228,22 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
       - 3D: KiCad has no USB4110 model and LCSC/easyeda2kicad has none either. J1 uses the stock USB4105 model (same housing);
         renders show its THT legs, which the real part doesn't have.
       - Backups from before the swap: `~/.cache/claude-kicad-review/backup/*.before-usb4110`.
-- [ ] **U4 knob moved past the board edge (mainboard, 2026-12-15; knob tab 2026-12-16); confirm with JLCPCB.** The ALPS RK10J11R0A0H
-      (C470766, 14 mm flat thumbwheel on B.Cu) was kept instead of being replaced:
-      - **Owner is still not happy with the knob pot (2026-12-17).** The knob tab is in, but the U4 solution as a whole is
-        not settled. Revisit it before ordering; options include a different pot or knob, or a recessed wall around the notch.
-      - **Knob tab (2026-12-16, owner's idea):** the south edge has a tab only where U4 sits: x 160.8–176.2 (15.4 mm; the
-        side tabs, pad 6, span 14.4 mm, so this leaves 0.5 mm copper-to-edge), from y 130.5 to **133.6**, corners R 1 mm.
-        U4 is back on the full footprint `RES-SMD_RK10J11R0A0H` (both frame pegs) and moved another 1.07 mm south, to
-        **(168.5, 125.7)**: rear peg hole at y 132.3 (0.75 mm of board left past its drill), pad 6 on the tab, wheel edge
-        y 135.14, about **1.3 mm** past the outer wall face (was 0.2). The tab ends 0.28 mm inside the outer face, so it sits
-        in the knob notch. The pad 2/3 tracks were lengthened to the new pad row (y 119.1), the GND via (168.5, 124.0) was
-        removed (the front peg sits there now), and the GND zone outlines go to y 134.5. Backups:
-        `~/.cache/claude-kicad-review/backup/*.before-nose`. The `_NoRearPeg` footprint is still in the library but unused.
-        The history below is from 2026-12-15:
-      - U4 moved 2.55 mm south, to (168.5, 124.631). It now uses the project footprint `RES-SMD_RK10J11R0A0H_NoRearPeg`
-        (the rear frame-peg hole is removed; the peg hangs off the board). The bottom edge moved from y 130.0 to **130.5**
-        (board now 42 × 72.5 mm), and the GND pours were extended. Four GND vias moved; J6 pins 1/3 now reach GND
-        through an F.Cu track to a via at (163.4, 117.45).
-      - All old values and the revert path are in `mainboard/U4_KNOB_REVERT.md`. Revert if JLCPCB won't assemble
-        a part that overhangs the edge.
-      - The wheel now sits just under the rim of the housing's shallow part and sticks out only about 0.2 mm
-        (see "Housing" below). The knob position was planned for the deep part, before the mounting was swapped.
-      - Not checked yet: the real pot against the slot (check with a print).
+- [ ] **U4 knob pot: switched to ALPS RK10J11E0034 (C470643), knob tab removed (2026-12-19).**
+      - 10 kΩ linear, through-hole, 14 mm wheel, 1.8 mm high (old RK10J11R0A0H: SMD, 2.5 mm). On B.Cu, **knob centre (168.5, 127.4)**,
+        pins at y 119.9, frame tabs at (163.5 / 173.5, 129.9). South edge is straight, at y **131.0**.
+      - Terminals are **1, dummy, 2, dummy, 3** (old part: 1, 2, dummy, dummy, 3), so the wiper is the middle pin.
+        Footprint `RES-TH_RK10J11E0034` is drawn from the ALPS datasheet. **Don't use EasyEDA's footprint for C470643**
+        (`RES-TH_RK10J12E0A0A`, the dual version): its pad 3 sits on a dummy terminal. Only its 3D model is used (z offset +0.9 mm,
+        so the frame sits on the board).
+      - Rerouted for the pins: the 1 mm VBUSF trunk now runs south of them (F.Cu, y 121.5), C13 moved to (170.3, 122.85),
+        GND vias (165.2 / 172.2, 120.3) moved to (165.2 / 172.6, 122.6).
+      - **Wheel reach:** the wheel edge is at y 134.4, about 0.53 mm past the housing's outer face (y 133.87 at wheel height).
+        For this the south edge went from y 130.5 to 131.0 (owner's OK, 2026-12-19) and the tab slots were cut to 0.9 × 1.2 mm
+        with 1.5 × 1.6 mm pads (0.2 mm ring towards the edge). Don't move the edge further: the housing wall is at y 131.39
+        at the board's B side, so 0.39 mm is left for outline tolerance (±0.2), screw play and moulding.
+        A shallow finger recess around the notch is still recommended. Backups from before: `*.before-edge131`.
+      - The old footprints and symbol are still in the library, unused. Backups: `~/.cache/claude-kicad-review/backup/*.before-rk10j11e`.
+        History of the old pot's positions: `mainboard/U4_KNOB_REVERT.md`.
 - [ ] **Housing: Hammond 1556B, fit check in FreeCAD (2026-12-15; no cutouts modelled or built yet).**
       - **Mounting (owner's decision):** the mainboard sits in the **shallow part** (Hammond calls it "1556B Bottom",
         15 mm; called *Base* in the fit model), B side down on its 4 PCB bosses (30 × 50 mm pattern, same as the
@@ -271,18 +258,18 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         part's outer floor.
       - **Heights (h):** shallow part inner floor 2.5, bosses 12.5, rim 15. Mainboard B 12.5, F 14.1. Expansion F on
         the deep part's bosses at 37.0; deep part inner ceiling 42.5. Housing centre = mainboard (168.5, 94).
-      - **Shallow part's wall** (2.5 mm, 2° draft) at board height: inner face 37.38 mm from the centre (board y 131.38
-        south, 56.62 north), outer face 39.88 (y 133.88 / 54.12). The mainboard has 0.88 mm of play to the south wall and
-        1.38 mm to the north wall.
-      - **Results (`fit_report.txt`, 2026-12-15):**
-        - U4 wheel into the south wall (21.9 mm³) at h 10.4–12.6, x 163–174. Expected: there's no slot yet.
+      - **Shallow part's wall** (2.5 mm, 2° draft) at board height: inner face 37.39 mm from the centre at the B side (board y 131.39
+        south, 56.61 north; 0.06 mm wider at the F side), outer face 39.88 (y 133.88 / 54.12). The mainboard has 0.39 mm of play to the south wall and
+        1.39 mm to the north wall.
+      - **Results (`fit_report.txt`, rerun 2026-12-19 with the new pot and y 131.0 edge):**
+        - U4 wheel and frame into the south wall (15.5 mm³) at h 10.6–12.4, x 162.8–174.2. Expected: there's no slot yet.
         - Expansion U2 (LED, F side) grazes the deep part's boss under expansion MH3 (0.009 mm³). Check this with
           the real part; if needed, move U2 about 0.5 mm away from MH3.
         - R7 is 0.375 mm from the shallow part's MH4 boss. Nothing else is within 0.5 mm.
-      - **Wheel (U4):** cut a **notch open from the rim**, about 16.5 mm wide (wheel 14 mm, knob tab 15.4 mm), down to
-        h about 10 (5 mm deep). The knob tab sits in the same notch, and the deep part closes it on top. The board can
-        then simply be dropped in. Since the knob tab (2026-12-16) the wheel edge is at y 135.14, about 1.3 mm past the outer
-        face (y 133.88); it was 0.2 mm before. The fit report above predates the tab: rerun it.
+      - **Wheel (U4):** cut a **notch open from the rim**, at least 12.5 mm wide (the wheel is 11.3 mm wide where it passes the
+        wall, x 162.8–174.2), down to h about 10 (5 mm deep); the deep part closes it on top, and the board can simply be
+        dropped in. The wheel is at h 10.7–11.6 and its frame reaches into the notch up to h 12.5. Make the notch wider or
+        add a recess for finger access.
       - **USB J1:** J1 is on F at h 14.1–17.4, so it sits across the joint between the two parts (rim at 15). Its front is
         at y 57.27, more than 0.5 mm from the walls. The GCT mating drawing needs at least 1.85 mm from the receptacle
         face to the plug overmold, so the plug face ends up at y ≈ 55.4, inside the wall. Cut an **overmold-sized

@@ -1,5 +1,10 @@
 # U4 (volume thumbwheel): position before the 2026-12-15 shift
 
+**Update 2026-12-19: historical.** U4 is now the through-hole RK10J11E0034 at (168.5, 127.4), the knob tab is gone
+and the south edge is at y 131.0.
+Everything below is about the old SMD pot RK10J11R0A0H; going back to it also means restoring the old symbol, the VBUSF
+trunk and C13 (backups `*.before-rk10j11e`, or commit `96ee20e`).
+
 **Update 2026-12-16 (knob tab):** U4 moved again, to (168.5, 125.7), back on the full footprint
 `RES-SMD_RK10J11R0A0H`, and the south edge got a 15.4 × 3.1 mm tab (x 160.8–176.2, to y 133.6). The GND
 via (168.5, 124.0) from the table below is gone, and the pad 2/3 tracks now end at y 119.1. To undo only the tab, restore
