@@ -87,23 +87,13 @@
 	)
 	(fp_line
 		(start -7.6195 6.7175)
-		(end -7.6195 9.778)
+		(end -7.6195 8.75)
 		(stroke
 			(width 0.254)
 			(type default)
 		)
 		(layer "F.SilkS")
 		(uuid "5ed7eb0d-c672-449c-bd90-e58019c2aafd")
-	)
-	(fp_line
-		(start -7.6195 9.778)
-		(end 7.6205 9.778)
-		(stroke
-			(width 0.254)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "82594a64-10b9-4791-9c86-a8a37d5f1907")
 	)
 	(fp_line
 		(start 2.921 -5.08)
@@ -136,7 +126,7 @@
 		(uuid "d752807b-b99c-4334-a58d-3ca5b3c7c40f")
 	)
 	(fp_line
-		(start 7.6205 9.778)
+		(start 7.6205 8.75)
 		(end 7.6205 6.7175)
 		(stroke
 			(width 0.254)
@@ -511,7 +501,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/EASYEDA_MODELS/TF-SMD_XKTF-015-N.step"
 		(offset
-			(xyz 0 -2.082 -0.6)
+			(xyz 0 -2.082 0)
 		)
 		(scale
 			(xyz 1 1 1)

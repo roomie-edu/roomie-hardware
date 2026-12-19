@@ -49,7 +49,7 @@ or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roo
 
 ## Board facts
 
-**Mainboard:** 42 × 73 mm (72 until 2026-12-15, 72.5 until 2026-12-19; the knob tab of 2026-12-16 is gone), 2 layers, board origin (147.5, 58.0). ESP32-S3-WROOM-1 (U1) on B.Cu,
+**Mainboard:** 42 × 74 mm (y 57.0–131.0; both short edges were moved out on 2026-12-19, the knob tab of 2026-12-16 is gone), 2 layers, reference origin (147.5, 58.0), which is 1 mm below the top edge. ESP32-S3-WROOM-1 (U1) on B.Cu,
 antenna along the right edge (keepout x ≥ 183.1, y 71–119). Mounting holes 3.7 mm at relative
 (6, 11) MH1, (36, 11) MH2, (36, 61) MH3, (6, 61) MH4 mm, numbered clockwise from top left (USB-C at the
 top, seen from F). They are board-only footprints, not in the schematic; renamed 2026-12-13, the old names were
@@ -70,13 +70,14 @@ with a real cable at the 21.3 mm gap).
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
 ### Mainboard (DRC: 0 unconnected, 0 schematic mismatches)
-Known DRC baseline with `--severity-all`: **12 items**, all intentional or pre-existing. They are
+Known DRC baseline with `--severity-all`: **8 items**, all intentional or pre-existing. They are
 4 hole_clearance (J1's peg holes 0.194 mm from its own GND pads, stock GCT footprint, 6 µm short; harmless), 3 items_not_allowed (MH2/MH3 in the
-antenna keepout), 4 silk_edge_clearance and 1 silk_over_copper (silk the fab clips anyway). Anything above 12 is new (13 until 2026-12-19, when the knob tab's silk item went away).
-All 12 are excluded in `.kicad_pro` (2026-12-17), so DRC shows only excluded items; anything not excluded is new.
+antenna keepout) and 1 silk_over_copper (J8, silk the fab clips anyway). Anything above 8 is new (13 until 2026-12-19; the knob tab and
+J8's silk over the board edge are gone).
+All 8 are excluded in `.kicad_pro` (2026-12-17), so DRC shows only excluded items; anything not excluded is new.
 Exclusion keys are `type|x_nm|y_nm|uuidA|uuidB`, with the marker's exact collision point, which kicad-cli doesn't report
 (the item positions it prints are different). For the J1 hole_clearance items the point is the pad's rounded-corner centre
-(165.45 / 171.55, 64.255), pad UUID first. To add one from outside KiCad: put candidate keys in, rerun DRC, keep the one that
+(165.45 / 171.55, 63.755), pad UUID first. To add one from outside KiCad: put candidate keys in, rerun DRC, keep the one that
 matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit them while it's open (check for `~*.lck`).
 (It was 26 until 2026-12-15, when the J1 shield's starved_thermal went away with the USB4110 swap, and 25 until
 2026-12-17, when the board's minimum through-hole went from 0.3 to 0.2 mm and the 12 drill_out_of_range items went away.)
@@ -228,6 +229,13 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
       - 3D: KiCad has no USB4110 model and LCSC/easyeda2kicad has none either. J1 uses the stock USB4105 model (same housing);
         renders show its THT legs, which the real part doesn't have.
       - Backups from before the swap: `~/.cache/claude-kicad-review/backup/*.before-usb4110`.
+- [x] **USB J1 and microSD J8 moved to the housing wall (2026-12-19, owner's OK).**
+      - Board edge y 58.0 → **57.0** (0.39 mm to the wall). J1 0.5 mm north, now at (168.5, 60.5), front y 56.8. J8 1.69 mm north
+        and **2.15 mm west**, now at (166.35, 66.183), front y 56.85. Both are about 0.2 mm from the wall.
+      - J8 had to move sideways because its left peg hole sat between J1's left shell pads (0.4 mm of room). The hole is now west of
+        them, with 0.3 mm to J1's front pad. **J1 and J8 can't be moved independently; check the peg holes against J1's pads.**
+      - The SD tracks between J8 and R13–R17/C19 were rerouted, SD_SPI_CS loops around J8's rear left pad, and 8 GND vias moved.
+      - J8's silkscreen: front line removed and side lines shortened, in the library and on the board. Backups: `*.before-north57`.
 - [ ] **U4 knob pot: switched to ALPS RK10J11E0034 (C470643), knob tab removed (2026-12-19).**
       - 10 kΩ linear, through-hole, 14 mm wheel, 1.8 mm high (old RK10J11R0A0H: SMD, 2.5 mm). On B.Cu, **knob centre (168.5, 127.4)**,
         pins at y 119.9, frame tabs at (163.5 / 173.5, 129.9). South edge is straight, at y **131.0**.
@@ -260,8 +268,8 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         the deep part's bosses at 37.0; deep part inner ceiling 42.5. Housing centre = mainboard (168.5, 94).
       - **Shallow part's wall** (2.5 mm, 2° draft) at board height: inner face 37.39 mm from the centre at the B side (board y 131.39
         south, 56.61 north; 0.06 mm wider at the F side), outer face 39.88 (y 133.88 / 54.12). The mainboard has 0.39 mm of play to the south wall and
-        1.39 mm to the north wall.
-      - **Results (`fit_report.txt`, rerun 2026-12-19 with the new pot and y 131.0 edge):**
+        0.39 mm to the north wall.
+      - **Results (`fit_report.txt`, rerun 2026-12-19 with the new pot, 74 mm board, and J1/J8 at the wall):**
         - U4 wheel and frame into the south wall (15.5 mm³) at h 10.6–12.4, x 162.8–174.2. Expected: there's no slot yet.
         - Expansion U2 (LED, F side) grazes the deep part's boss under expansion MH3 (0.009 mm³). Check this with
           the real part; if needed, move U2 about 0.5 mm away from MH3.
@@ -271,15 +279,17 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         dropped in. The wheel is at h 10.7–11.6 and its frame reaches into the notch up to h 12.5. Make the notch wider or
         add a recess for finger access.
       - **USB J1:** J1 is on F at h 14.1–17.4, so it sits across the joint between the two parts (rim at 15). Its front is
-        at y 57.27, more than 0.5 mm from the walls. The GCT mating drawing needs at least 1.85 mm from the receptacle
-        face to the plug overmold, so the plug face ends up at y ≈ 55.4, inside the wall. Cut an **overmold-sized
+        at y 56.8, 0.24 mm from the wall. The GCT mating drawing needs at least 1.85 mm from the receptacle
+        face to the plug overmold, so the plug face ends up at y ≈ 54.9, inside the wall (outer face y 54.1). Cut an **overmold-sized
         opening of about 13 × 7.2 mm**, centred on the receptacle (h ≈ 15.7), split between the two parts. The USB-C spec,
         from memory, limits the overmold to 12.35 × 6.5 mm.
-      - **microSD J8:** J8 is on B at h about 10.5–12.5, its front at y about 58.5, about 1.9 mm behind the north wall.
-        It needs a card slot opening in the shallow part's wall below the USB opening, about 16.5 mm wide (J8's body).
-        J8's real height (1.8–2.0 mm per drawing; its 3D model is 1.45 mm) no longer matters.
+      - **microSD J8:** J8 is on B at h about 10.5–12.5, its front at y 56.85, 0.2 mm behind the north wall.
+        It needs a card slot opening in the shallow part's wall. The card (11 mm wide) is centred at x ≈ 165.4, i.e. about 3.1 mm
+        west of the USB port's centre (card centre is 0.95 mm off J8's centre per the XKB drawing).
+        J8 is 1.8–2.0 mm high per drawing. Its 3D model is 2.05 mm and sat 0.6 mm too deep in the board until
+        2026-12-19 (z offset is now 0).
       - **SD card and USB cable at the same time: OK.** Locked, the card sticks out about 2.5 mm past J8's front
-        (y ≈ 56.0, inside the wall), about 5.6 mm when ejected (XKB drawing, labels unclear). The plug's lower edge
+        (y ≈ 54.35, about 0.2 mm inside the outer face), about 5.6 mm when ejected (XKB drawing, labels unclear). The plug's lower edge
         stays above the card. With a plug in, the card can't be ejected, which the owner accepts. Without a cable,
         ejecting the recessed card needs a fingernail or a pen tip.
       - **Microphone:** MK1's sound hole goes through the expansion board to its F side, which faces the deep part's

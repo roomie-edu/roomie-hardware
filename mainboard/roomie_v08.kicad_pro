@@ -78,19 +78,19 @@
       ],
       "drc_exclusions": [
         [
-          "hole_clearance|165450000|64255000|543bd196-0e20-48fb-b178-77be72f974ab|1887cb91-8262-4c97-abe3-16f4716c1b10",
+          "hole_clearance|165450000|63755000|543bd196-0e20-48fb-b178-77be72f974ab|1887cb91-8262-4c97-abe3-16f4716c1b10",
           ""
         ],
         [
-          "hole_clearance|165450000|64255000|811adbe4-1a8d-4edc-914c-4643c4f05f58|1887cb91-8262-4c97-abe3-16f4716c1b10",
+          "hole_clearance|165450000|63755000|811adbe4-1a8d-4edc-914c-4643c4f05f58|1887cb91-8262-4c97-abe3-16f4716c1b10",
           ""
         ],
         [
-          "hole_clearance|171550000|64255000|6de1d3d4-757b-48cc-8a6d-c8b0b7b91341|d3cdcf2c-036f-4d9c-8292-9692c41acb2c",
+          "hole_clearance|171550000|63755000|6de1d3d4-757b-48cc-8a6d-c8b0b7b91341|d3cdcf2c-036f-4d9c-8292-9692c41acb2c",
           ""
         ],
         [
-          "hole_clearance|171550000|64255000|8a87f650-94a0-4556-8e9a-ed6a6106646b|d3cdcf2c-036f-4d9c-8292-9692c41acb2c",
+          "hole_clearance|171550000|63755000|8a87f650-94a0-4556-8e9a-ed6a6106646b|d3cdcf2c-036f-4d9c-8292-9692c41acb2c",
           ""
         ],
         [
@@ -106,23 +106,7 @@
           ""
         ],
         [
-          "silk_edge_clearance|160880500|58094629|23c8870e-cb25-4515-ae01-e2cd2d585c6a|2ac855d7-ef44-4122-a358-62cec22d800d",
-          ""
-        ],
-        [
-          "silk_edge_clearance|160880500|58094629|23c8870e-cb25-4515-ae01-e2cd2d585c6a|4dadc7f3-9ea2-4946-bbfc-f0d6e3313cad",
-          ""
-        ],
-        [
-          "silk_edge_clearance|163920000|62643898|8eefb0c0-9d1e-4cb0-aa19-3f44433a5914|a58a5d0f-7a16-40a3-8aa4-2fb1a1377cd9",
-          ""
-        ],
-        [
-          "silk_edge_clearance|176120500|58094629|23c8870e-cb25-4515-ae01-e2cd2d585c6a|b18678b3-7a1c-42ae-81d0-87bbbc8ef89a",
-          ""
-        ],
-        [
-          "silk_over_copper|160880000|63672629|ab341b9c-2c21-4c9c-846a-08f0342ff9fc|3f7a287c-766d-476a-9849-753f165c19a9",
+          "silk_over_copper|158730000|61982629|ab341b9c-2c21-4c9c-846a-08f0342ff9fc|3f7a287c-766d-476a-9849-753f165c19a9",
           ""
         ]
       ],
