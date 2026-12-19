@@ -330,8 +330,11 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         8 Ω, 2 W, Ø 34 mm, no screw holes. Centre at board (168.5, 94) = housing centre. The flange sits on the **outside** of the shallow
         part's floor (glue ring 1.5 mm wide); hole Ø 31 mm plus two small notches for the solder lugs. The cone side stands 4.4 mm out;
         the legs are 10 mm high (owner), so 5.6 mm stay free.
-        - Magnet top at h 11.2 ± 0.5; 1.1 mm to the ESP32 with the **3 mm spacers** (6 mm outside, 3.2 mm inside, screws 3 mm longer).
-          Use plastic spacers: MH2/MH3 are in the antenna keepout. Spacer MH4 is 0.38 mm from R7, so not wider than 6 mm.
+        - Magnet top at h 11.2 ± 0.5; 1.1 mm to the ESP32 with the **3 mm spacers**.
+        - **Spacers: Harwin R40-6710394** (owner's pick, 2026-12-20): nylon, 3 mm high, 6.3 mm outside, 4.2 mm hole. The posts (Ø 6, bore 2.8 mm)
+          take **#6 (3.5 mm) self-tapping screws**, so the spacer has 0.35 mm of play. Screws about 3.5 × 13 mm (1/2").
+          For the spacer at MH4, R7 and C11 were moved 0.7 mm east on 2026-12-20 (with one GND via, now at 159.15, 121.133); their pads
+          are now at least 0.3 mm clear of it even with the play used up. Don't move them back. Backup: `*.before-mh4`.
         - The magnet's edge (x 181.5) is about 2 mm from the ESP32 antenna sideways: test the Wi-Fi range.
         - Flipping the mainboard (ESP32 up) was checked and rejected: J3/J5 would hang lower than the ESP32 does, and J6 would face away.
       - To do: try a printed wall section with the real parts.
