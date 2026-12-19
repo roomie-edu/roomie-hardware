@@ -59,13 +59,13 @@ MH3/MH2/MH4/MH4 (one duplicate). Their labels sit diagonally next to each hole. 
 Mic MK1 (ICS-43434, bottom port, hole through PCB) on B.Cu, J6 FPC on B.Cu at (154.0, 110.484).
 Mounting holes MH3 (142.65, 114.957) and MH4 (172.65, 114.957), i.e. relative (6, 11) and (36, 11).
 
-**Stack:** the expansion board sits 21.3 mm above the mainboard's *bottom* hole pair (the end
+**Stack:** the expansion board sits 18.3 mm (21.3 mm before the 3 mm spacers of 2026-12-19) above the mainboard's *bottom* hole pair (the end
 away from USB-C), not rotated, component side (B) facing down. That gap comes from the housing: the mainboard
 sits on the shallow part's PCB bosses, the expansion board's F side on the deep part's bosses (see Open points). The two J6 connectors are then
 directly above each other (within 0.01 mm) and face the same way. Mainboard pin N lands on
 expansion pin 13−N, which matches both schematics (checked for every signal). Use a U-loop
 FFC with contacts on the **same side** at both ends ("type A"), about 35–40 mm long (verify
-with a real cable at the 21.3 mm gap).
+with a real cable at the 18.3 mm gap).
 
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
@@ -254,6 +254,10 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
       - The old footprints and symbol are still in the library, unused. Backups: `~/.cache/claude-kicad-review/backup/*.before-rk10j11e`.
         History of the old pot's positions: `mainboard/U4_KNOB_REVERT.md`.
 - [ ] **Housing: Hammond 1556B, fit check in FreeCAD (2026-12-15; cutouts modelled 2026-12-19, not built yet).**
+      - **3 mm spacers since 2026-12-19 (`LIFT` in `roomie_fit.py`):** the mainboard sits 3 mm above the shallow part's bosses. All mainboard
+        heights (h) in the older notes below are without spacers: **add 3 mm** (B at h 15.5, F at 17.1). Gap to the expansion
+        board: 21.3 → **18.3 mm**. Current openings: wheel notch h 13.0–18.2, USB h 14.9–22.4, SD h 13.1–16.3, each now in both parts.
+        The buttons, light pipe and mic holes did not move. `fit_report.txt` has the current values.
       - **Mounting (owner's decision):** the mainboard sits in the **shallow part** (Hammond calls it "1556B Bottom",
         15 mm; called *Base* in the fit model), B side down on its 4 PCB bosses (30 × 50 mm pattern, same as the
         mainboard holes). The expansion board sits in the **deep part** ("1556B TOP", 30 mm; *Lid* in the model), F side
@@ -279,7 +283,24 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         wheel notch x 160.5–176.5, h 10 up to the rim (shallow part); USB opening x 162–175, h 12.2–19.4, R 1 (both parts);
         SD slot x 159.4–171.4, h 10.1–12.6 (shallow part), merging into the USB opening because only ~0.6 mm would be left between them.
         `TEST_BODIES` (USB plug body at the spec maximum, card locked and ejected) all clear; the plug body has only 0.06 mm at its
-        corners, as it's modelled with sharp ones. Not modelled: mic hole, LED, button and speaker openings, finger recess.
+        corners, as it's modelled with sharp ones. Not modelled: legs, finger recess.
+      - **Buttons (Joy-IT Button-xxx-Micro, 24 mm arcade type, datasheet in `../../buttons/`; modelled 2026-12-19):** one in each long
+        side wall at board y 94 (middle), **green = west, red = east** (owner). Centre at **h 24.0**, hole Ø 23.8 mm (datasheet 23.5),
+        tilted 2° with the wall. The Ø 27 rim ends at h 37.5; the wall starts to round off at h 38.2. The hole crosses the joint
+        (lowest point h 12.1), but the clips sit in the deep part, so the buttons stay in it when the housing is opened.
+        - No manufacturer 3D model. Measured by the owner from the rim's underside: **18 mm to the end of the solid part** (datasheet: 17),
+          28 mm to the terminal tips (thin, bendable). The terminals' shape and place are assumed in the model. Clips left out (owner:
+          not as they really are).
+        - Solved 2026-12-20: the solid part ends before the board edge, so neither button needs turning and J5 stays. (Earlier notes treated all
+          28 mm as solid.) Insulate the terminals with heat-shrink: they hang over the mainboard, close to J5's plug.
+        - **Wi-Fi risk:** the east button's terminals and wires sit only a few mm above the ESP32 antenna (x 183–189, y 86–104).
+          Lead the wires away from it and test the range.
+      - **LED light pipe (Bivar PLP5-2-250, Ettinger 063.67.211; modelled 2026-12-19):** pressed from outside into the deep part's closed
+        end, centred above expansion U2: main board coordinates **x 149.62, y 114.19**, i.e. 18.88 mm west and 20.19 mm south of the
+        housing centre. Hole **Ø 3.96 mm** (datasheet 0.156 in, +0.025/-0.05). Pipe Ø 3.9, 6.4 mm long below the Ø 5 flange, which stands
+        1.3 mm proud. Gap to the LED 0.65 mm (LED 0.95 mm high per datasheet), 0.85 mm to the post under expansion MH3.
+        - The housing wall is 2.5 mm there; the datasheet allows 1.2-2.36 mm panels. Try the press fit on a test piece.
+        - If U2 moves, change `PIPE_XY` in `roomie_fit.py`.
       - **Wheel (U4):** cut a **notch open from the rim**, at least 12.5 mm wide (the wheel is 11.3 mm wide where it passes the
         wall, x 162.8–174.2), down to h about 10 (5 mm deep); the deep part closes it on top, and the board can simply be
         dropped in. The wheel is at h 10.7–11.6 and its frame reaches into the notch up to h 12.5. Make the notch wider or
@@ -298,9 +319,22 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         (y ≈ 54.35, about 0.2 mm inside the outer face), about 5.6 mm when ejected (XKB drawing, labels unclear). The plug's lower edge
         stays above the card. With a plug in, the card can't be ejected, which the owner accepts. Without a cable,
         ejecting the recessed card needs a fingernail or a pen tip.
-      - **Microphone:** MK1's sound hole goes through the expansion board to its F side, which faces the deep part's
-        closed end about 5.5 mm away. The deep part probably needs a sound hole above MK1.
-      - To do: decide the mic, LED, button and speaker openings; try a printed wall section with the real parts.
+      - **Microphone (modelled 2026-12-19):** MK1's sound port goes through the expansion board to its F side, at main board coordinates
+        x 168.5, y 122.09 (on the housing's centre line, 28.1 mm south of its centre). Above it, 10 holes Ø 1.5 mm in the deep part's closed
+        end form an ellipse, rows of 3/4/3 (x pitch 2.6, row pitch 2.3 mm), with none straight above the port.
+        - A soft closed-cell foam ring between board and housing seals the port off from the inside (speaker, button clicks): opening
+          11.5 × 8 mm, outside 16.5 × 12 mm, 6 mm thick uncompressed. The ceiling curves down to the south, so the ring is squeezed to
+          5.5 mm in the north and 2.6 mm in the south. An opening of 10.5 × 7 is too small: the corner holes would end under the foam.
+        - Fine acoustic mesh under the holes against dust; nothing on the port itself. Parameters: `MIC_*`, `FOAM_*` in `roomie_fit.py`.
+      - **Speaker: Ekulit LSM-34M/F (owner's decision, 2026-12-19; datasheet in `../../speaker/`), under the mainboard, facing down.**
+        8 Ω, 2 W, Ø 34 mm, no screw holes. Centre at board (168.5, 94) = housing centre. The flange sits on the **outside** of the shallow
+        part's floor (glue ring 1.5 mm wide); hole Ø 31 mm plus two small notches for the solder lugs. The cone side stands 4.4 mm out;
+        the legs are 10 mm high (owner), so 5.6 mm stay free.
+        - Magnet top at h 11.2 ± 0.5; 1.1 mm to the ESP32 with the **3 mm spacers** (6 mm outside, 3.2 mm inside, screws 3 mm longer).
+          Use plastic spacers: MH2/MH3 are in the antenna keepout. Spacer MH4 is 0.38 mm from R7, so not wider than 6 mm.
+        - The magnet's edge (x 181.5) is about 2 mm from the ESP32 antenna sideways: test the Wi-Fi range.
+        - Flipping the mainboard (ESP32 up) was checked and rejected: J3/J5 would hang lower than the ESP32 does, and J6 would face away.
+      - To do: try a printed wall section with the real parts.
 - [ ] **Expansion GND pour vs. ESP32 antenna keepout (left as-is on purpose, 2026-12-14).** Measured with the
       expansion board stacked (J6 over J6, offset exp → main = +10.85, +4.043 mm):
       - Antenna (module end) in mainboard coordinates: x 183.1–189.1, y 86–104. U1's footprint keepout: x ≥ 183.1, y 71–119.
