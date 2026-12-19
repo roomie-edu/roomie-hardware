@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.9"
     },
-    "CreationDate": "2026-12-13T17:48:57+01:00"
+    "CreationDate": "2026-12-19T21:43:40+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "roomie_v08_exp_board",
       "GUID": "726f6f6d-6965-45f7-9630-385f6578705f",
-      "Revision": "rev?"
+      "Revision": "A"
     },
     "Size": {
       "X": 42.05,

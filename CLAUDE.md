@@ -110,15 +110,15 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
   - TP6 and TP7 are near the bottom edge, fed through vias at (155.7, 113.375) and
     (152.38, 114.45).
 - **Second mounting hole:** MH3 added (board-only footprint, a copy of MH4), mirrored to MH4.
-- **LED:** U2 (WS2812B) moved to **F.Cu (faces up)**. Its centre is 4.30 mm north and 3.85 mm
+- **LED:** U2 (WS2812B) moved to **F.Cu (faces up)**. Its centre is 4.90 mm north and 3.85 mm
   west of MH3's centre. The spec was 5.7 mm west, but 3.85 is the limit before the courtyard
   leaves the board / pads break the 0.5 mm copper-edge clearance. DIN comes up through a via at
   (147.35, 119.8) and runs on F.Cu past MH3 (VBUSF routing: see "JLCPCB prep"). GND goes to the
   F.Cu pour.
 - Dead-end CLK stub removed; silkscreen cleaned.
 - **JLCPCB prep (2026-12-13).**
-  - C2 moved to F.Cu at (138.3, 107.7), right above U2's VDD pin, with its own GND via at
-    (139.3, 108.1). VBUSF now runs TP3 → via (151.5, 120.1) → F.Cu → C2 → U2 pin 2.
+  - C2 moved to F.Cu at (138.3, 107.1; 107.7 until 2026-12-19), right above U2's VDD pin, with its own GND via at
+    (138.78, 107.66). VBUSF now runs TP3 → via (151.5, 120.1) → F.Cu → C2 → U2 pin 2.
   - J6, U1, U2 now have the SMD attribute (they were missing from the position file).
   - TP1–TP7 are excluded from BOM and position files; JP1 from position files too. The TPs are
     also `in_bom no` in the schematic.
@@ -126,7 +126,8 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
     both the schematic and the PCB.
   - Bottom-side reference labels re-placed at the nearest free spot (they had drifted up to 4.5 mm away).
   - Outputs are in `expansion-board/jlcpcb/`: `gerber_roomie_v08_exp_board.zip` (Gerbers +
-    PTH/NPTH drill), `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv`. **Regenerate them after any board change.**
+    PTH/NPTH drill), `BOM_JLCPCB.csv`, `CPL_JLCPCB.csv`. **Regenerate them after any board change** (last: 2026-12-19).
+    Gerber options: `--no-x2 --no-netlist --subtract-soldermask`; drill: `--format excellon --excellon-separate-th`.
   - DRC: 0 items (the 3 lib_footprint_mismatch warnings went away once the library got the SMD type).
     ERC: 3 pin-type conflicts, all harmless (the symbol-library mismatch is gone since 2026-12-14, see below).
 
@@ -252,7 +253,7 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         A shallow finger recess around the notch is still recommended. Backups from before: `*.before-edge131`.
       - The old footprints and symbol are still in the library, unused. Backups: `~/.cache/claude-kicad-review/backup/*.before-rk10j11e`.
         History of the old pot's positions: `mainboard/U4_KNOB_REVERT.md`.
-- [ ] **Housing: Hammond 1556B, fit check in FreeCAD (2026-12-15; no cutouts modelled or built yet).**
+- [ ] **Housing: Hammond 1556B, fit check in FreeCAD (2026-12-15; cutouts modelled 2026-12-19, not built yet).**
       - **Mounting (owner's decision):** the mainboard sits in the **shallow part** (Hammond calls it "1556B Bottom",
         15 mm; called *Base* in the fit model), B side down on its 4 PCB bosses (30 × 50 mm pattern, same as the
         mainboard holes). The expansion board sits in the **deep part** ("1556B TOP", 30 mm; *Lid* in the model), F side
@@ -270,10 +271,15 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         south, 56.61 north; 0.06 mm wider at the F side), outer face 39.88 (y 133.88 / 54.12). The mainboard has 0.39 mm of play to the south wall and
         0.39 mm to the north wall.
       - **Results (`fit_report.txt`, rerun 2026-12-19 with the new pot, 74 mm board, and J1/J8 at the wall):**
-        - U4 wheel and frame into the south wall (15.5 mm³) at h 10.6–12.4, x 162.8–174.2. Expected: there's no slot yet.
-        - Expansion U2 (LED, F side) grazes the deep part's boss under expansion MH3 (0.009 mm³). Check this with
-          the real part; if needed, move U2 about 0.5 mm away from MH3.
+        - With the cutouts below, nothing on the mainboard hits the housing any more.
+        - Expansion U2 (LED, F side) clears the deep part's post (R 3.3 mm) under expansion MH3 by 0.34 mm since it was moved
+          0.6 mm north on 2026-12-19; before, its corner overlapped the post.
         - R7 is 0.375 mm from the shallow part's MH4 boss. Nothing else is within 0.5 mm.
+      - **Cutouts in the fit model** (2026-12-19; `CUTOUTS` at the top of `roomie_fit.py`, board x / h):
+        wheel notch x 160.5–176.5, h 10 up to the rim (shallow part); USB opening x 162–175, h 12.2–19.4, R 1 (both parts);
+        SD slot x 159.4–171.4, h 10.1–12.6 (shallow part), merging into the USB opening because only ~0.6 mm would be left between them.
+        `TEST_BODIES` (USB plug body at the spec maximum, card locked and ejected) all clear; the plug body has only 0.06 mm at its
+        corners, as it's modelled with sharp ones. Not modelled: mic hole, LED, button and speaker openings, finger recess.
       - **Wheel (U4):** cut a **notch open from the rim**, at least 12.5 mm wide (the wheel is 11.3 mm wide where it passes the
         wall, x 162.8–174.2), down to h about 10 (5 mm deep); the deep part closes it on top, and the board can simply be
         dropped in. The wheel is at h 10.7–11.6 and its frame reaches into the notch up to h 12.5. Make the notch wider or
@@ -294,7 +300,7 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         ejecting the recessed card needs a fingernail or a pen tip.
       - **Microphone:** MK1's sound hole goes through the expansion board to its F side, which faces the deep part's
         closed end about 5.5 mm away. The deep part probably needs a sound hole above MK1.
-      - To do: model the openings as pockets in the fit model and rerun it.
+      - To do: decide the mic, LED, button and speaker openings; try a printed wall section with the real parts.
 - [ ] **Expansion GND pour vs. ESP32 antenna keepout (left as-is on purpose, 2026-12-14).** Measured with the
       expansion board stacked (J6 over J6, offset exp → main = +10.85, +4.043 mm):
       - Antenna (module end) in mainboard coordinates: x 183.1–189.1, y 86–104. U1's footprint keepout: x ≥ 183.1, y 71–119.
