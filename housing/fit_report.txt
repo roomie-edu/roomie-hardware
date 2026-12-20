@@ -1,0 +1,50 @@
+roomie fit check, EXP_GAP = 18.3 mm, 2026-12-20 01:08
+
+COLLISIONS (overlap volume; overlap box in board coords x/y, h = mm above the Base outer floor):
+  none
+
+NEAR MISSES (clearance < 0.5 mm; closest housing point in board coords x/y, h above the Base floor):
+  exp  PCB    vs Lid              0.090 mm   at x 153.50  y 120.85  h 37.00
+  main J8     vs Base             0.292 mm   at x 173.57  y 56.56  h 13.35
+  exp  U2     vs Lid              0.342 mm   at x 151.57  y 116.32  h 37.30
+  main PCB    vs Lid              0.399 mm   at x 189.52  y 131.40  h 17.02
+  main PCB    vs Base             0.486 mm   at x 189.53  y 131.49  h 15.48
+
+CUTOUTS (board x/y, h): 
+  Wheel_notch  in Base+Lid x 160.5..176.5 (16.0 wide)  h 13.0..18.2
+  USB_opening  in Base+Lid x 162.0..175.0 (13.0 wide)  h 14.9..22.4
+  SD_slot      in Base+Lid x 159.4..171.4 (12.0 wide)  h 13.1..16.3
+  Button_west_green in Base+Lid round, 23.8 mm, centre at board y 94.0  h 24.0, turned 0 deg
+  Button_east_red   in Base+Lid round, 23.8 mm, centre at board y 94.0  h 24.0, turned 0 deg
+  Light pipe   in Lid      round, 3.96 mm, centre at board x 149.62  y 114.19
+
+LIGHT PIPE (Bivar PLP5-2-250): clear; gap to the LED 0.65 mm by datasheet; closest: Lid 0.00 mm, exp U2 0.51 mm, exp C2 1.40 mm, exp PCB 1.69 mm
+
+SPEAKER LSM-34M/F (centre board x 168.5  y 94.0, hole 31.0 mm) and SPACERS (3.0 mm high, 6.3 mm outside):
+  speaker     clear; closest: Base 0.00 mm, main U1 1.11 mm, main C8 3.44 mm, main C23 3.58 mm, main C9 3.70 mm
+  spacer MH1  clear; closest: Base 0.00 mm, main PCB 0.00 mm, main J8 1.81 mm, main F1 2.22 mm, main C20 2.77 mm
+  spacer MH2  clear; closest: Base 0.00 mm, main PCB 0.00 mm, Lid 5.52 mm, main J8 6.63 mm, main R2 7.73 mm
+  spacer MH3  clear; closest: Base 0.00 mm, main PCB 0.00 mm, main FB1 1.17 mm, main C16 1.46 mm, main J7 2.17 mm
+  spacer MH4  clear; closest: Base 0.00 mm, main PCB 0.00 mm, main R7 0.90 mm, main C11 1.17 mm, plug on J4 2.13 mm
+
+MIC HOLES (centre board x 168.50  y 122.09): 10 x 1.5 mm; foam 2.6..5.5 mm high when built (6.0 mm free); holes inside the foam opening; foam touches parts: none
+
+BUTTONS (solid part 18 mm deep, terminal tips 28 mm; switch cross-section and terminals assumed):
+  Button_west_green plastic  HITS Lid (0.01 mm3); closest: main PCB 1.92 mm, main U6 4.13 mm, plug on J5 4.76 mm, main J5 4.87 mm, main C5 5.61 mm, m
+  Button_west_green switch   clear; closest: main PCB 2.98 mm, main U3 3.36 mm, main U6 3.37 mm, main C6 3.69 mm, plug on J5 3.77 mm, m
+  Button_east_red   plastic  HITS Lid (0.01 mm3); closest: main PCB 1.92 mm, main U1 2.37 mm, exp PCB 6.84 mm, main U8 9.13 mm, main C3 10.27 mm, mai
+  Button_east_red   switch   clear; closest: main J3 1.52 mm, main PCB 2.98 mm, main U8 3.73 mm, main U1 4.62 mm, main C25 5.21 mm, mai
+
+TEST BODIES vs housing:
+  USB_plug_body    vs Base  clear, 0.55 mm
+  USB_plug_body    vs Lid   clear, 0.06 mm
+  USB_plug_shell   vs Base  clear, 2.62 mm
+  USB_plug_shell   vs Lid   clear, 2.32 mm
+  SD_card_locked   vs Base  clear, 0.42 mm
+  SD_card_locked   vs Lid   clear, 0.69 mm
+  SD_card_ejected  vs Base  clear, 0.42 mm
+  SD_card_ejected  vs Lid   clear, 0.69 mm
+
+Footprints with a 3D model but no matched STEP geometry (check the model path): none
+
+(120 s)

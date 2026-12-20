@@ -32,3 +32,11 @@ Thumbs.db
 
 # Exception: 3D models the footprints reference via ${KIPRJMOD}/EASYEDA_MODELS/
 !**/EASYEDA_MODELS/*.step
+
+# Housing: our own simplified part models and the drilling template are kept. Hammond's housing model
+# (1556BBK.stp) and the full FreeCAD model, which contains it, are not (third-party geometry).
+housing/build/
+!housing/parts/*.step
+!housing/drill_and_foam_template.pdf
+__pycache__/
+docs/build/

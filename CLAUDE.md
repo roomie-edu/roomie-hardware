@@ -22,11 +22,17 @@ Git rules (owner's wishes):
 | `mainboard/roomie_v08.kicad_{pro,sch,pcb}` | Mainboard project. `NOTES.txt` = original to-do notes (German). `U4_KNOB_REVERT.md` = U4 position before the 2026-12-15 shift. |
 | `expansion-board/roomie_v08_exp_board.kicad_{pro,sch,pcb}` | Expansion board project. |
 | `expansion-board/jlcpcb/` | JLCPCB order outputs (Gerber zip, BOM, CPL, ordering notes). |
+| `housing/` | Fit script `roomie_fit.py`, `build.sh`, drilling template, fit report, simplified speaker/button models, parts list. |
+| `docs/` | Front-page pictures (`images/`) and `make_images.sh`, which recreates them. **Run both scripts after a board or housing change.** |
 | `*/libs/` | Project-local symbol/footprint libs, loaded via `${KIPRJMOD}/libs/...` (`project-roomie-main` / `project-roomie`). |
 
 Outside the repo (in `../`, not committed):
 - `../_old/`: old project copies (IW, PG, PG-new, PG-fix as it was, v0_8). Reference only.
-- `../../housing/fit/`: FreeCAD fit check of both boards in the housing (see "Housing" under Open points).
+- `../../housing/fit/`: work folder of the FreeCAD fit check (big files, the finished `roomie_fit.FCStd`). Since 2026-12-20 the
+  scripts live in the repo (`housing/`); `roomie_fit.py` and `make_template.py` there are symlinks to them.
+  Rebuild: `ROOMIE_FIT_DIR=<that folder> FREECADCMD="$HOME/Desktop/FreeCAD.AppImage freecadcmd" housing/build.sh`, same
+  variables for `docs/make_images.sh`.
+- Never commit Hammond's `1556BBK.*` or the full `roomie_fit.FCStd` (contains it): third-party geometry.
 - `../all_datasheets/`: datasheets. **Never commit datasheets** (the repo may be public; `.gitignore` blocks `*.pdf`).
 - `../libs/`: raw EasyEDA/vendor part downloads (.elibz etc.) the project libs were imported from. Not referenced by the projects.
 
@@ -265,10 +271,8 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         screwed against its bosses, B side (mic) facing down to the mainboard. Gap mainboard F → expansion B = **21.3 mm**.
       - **Fit model:** `../../housing/fit/` (outside the repo). `roomie_fit.py` places both board STEPs in
         `../../housing/cad/1556BBK.stp`, computes every part's overlap with or distance to the housing, and writes
-        `fit_report.txt` and `roomie_fit.FCStd` (about 80 s). Run it as a FreeCAD macro, or headless:
-        `~/Desktop/FreeCAD.AppImage freecadcmd -c "exec(open('<path>/roomie_fit.py').read())"`.
-        After a board change, re-export (`kicad-cli pcb export step --force --subst-models --user-origin 0x0mm`) and
-        rebuild `refs_*.json` (`~/.cache/claude-kicad-review/fc_refs.py`). Report heights are "h", mm above the shallow
+        `fit_report.txt` and `roomie_fit.FCStd` (about 80 s).
+        Run it with `housing/build.sh` (see "Outside the repo"), which also re-exports the boards and the `refs_*.json`. Report heights are "h", mm above the shallow
         part's outer floor.
       - **Heights (h):** shallow part inner floor 2.5, bosses 12.5, rim 15. Mainboard B 12.5, F 14.1. Expansion F on
         the deep part's bosses at 37.0; deep part inner ceiling 42.5. Housing centre = mainboard (168.5, 94).
