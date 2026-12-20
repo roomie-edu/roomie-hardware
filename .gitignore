@@ -40,3 +40,5 @@ housing/build/
 !housing/drill_and_foam_template.pdf
 __pycache__/
 docs/build/
+# Our own schematics as PDF
+!docs/schematic-*.pdf

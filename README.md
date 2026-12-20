@@ -35,6 +35,8 @@ Hammond 1556B housing.
 |:---:|:---:|:---:|
 | <a href="docs/images/schematic-mainboard.svg"><img src="docs/images/schematic-mainboard.svg" width="430" alt="Mainboard schematic"></a> | <a href="docs/images/layout-mainboard-top.svg"><img src="docs/images/layout-mainboard-top.svg" width="170" alt="Mainboard layout, front"></a> | <a href="docs/images/layout-mainboard-bottom.svg"><img src="docs/images/layout-mainboard-bottom.svg" width="170" alt="Mainboard layout, back"></a> |
 
+Schematic as PDF: [`schematic-mainboard.pdf`](docs/schematic-mainboard.pdf)
+
 ## Expansion board
 
 42 × 22 mm, 2 layers, with the microphone and the LED.
@@ -45,6 +47,8 @@ Hammond 1556B housing.
 |:---:|:---:|:---:|
 | <a href="docs/images/schematic-expansion.svg"><img src="docs/images/schematic-expansion.svg" width="330" alt="Expansion board schematic"></a> | <a href="docs/images/layout-expansion-top.svg"><img src="docs/images/layout-expansion-top.svg" width="220" alt="Expansion board layout, front"></a> | <a href="docs/images/layout-expansion-bottom.svg"><img src="docs/images/layout-expansion-bottom.svg" width="220" alt="Expansion board layout, back"></a> |
 
+Schematic as PDF: [`schematic-expansion.pdf`](docs/schematic-expansion.pdf)
+
 Click a picture to see it full size. The layouts of the back are mirrored, as if you were looking at the back.
 
 ## Folders
@@ -54,7 +58,7 @@ Click a picture to see it full size. The layouts of the back are mirrored, as if
 | [`mainboard/`](mainboard) | KiCad 10 project of the mainboard |
 | [`expansion-board/`](expansion-board) | KiCad 10 project of the expansion board, with the JLCPCB order files |
 | [`housing/`](housing) | Fit check of the boards in the housing, drilling template |
-| [`docs/`](docs) | Pictures on this page, and the script that makes them |
+| [`docs/`](docs) | Schematics as PDF, pictures on this page, and the script that makes them |
 
 ## Credits
 

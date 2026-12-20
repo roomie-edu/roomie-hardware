@@ -23,7 +23,7 @@ Git rules (owner's wishes):
 | `expansion-board/roomie_v08_exp_board.kicad_{pro,sch,pcb}` | Expansion board project. |
 | `expansion-board/jlcpcb/` | JLCPCB order outputs (Gerber zip, BOM, CPL, ordering notes). |
 | `housing/` | Fit script `roomie_fit.py`, `build.sh`, drilling template, fit report, simplified speaker/button models. No parts list: that goes on the website (owner). |
-| `docs/` | Front-page pictures (`images/`) and `make_images.sh`, which recreates them. **Run both scripts after a board or housing change.** |
+| `docs/` | Schematic PDFs (`schematic-*.pdf`, linked in the README), front-page pictures (`images/`) and `make_images.sh`, which recreates both. **Run both scripts after a board or housing change.** |
 | `*/libs/` | Project-local symbol/footprint libs, loaded via `${KIPRJMOD}/libs/...` (`project-roomie-main` / `project-roomie`). |
 
 Outside the repo (in `../`, not committed):
@@ -33,7 +33,7 @@ Outside the repo (in `../`, not committed):
   Rebuild: `ROOMIE_FIT_DIR=<that folder> FREECADCMD="$HOME/Desktop/FreeCAD.AppImage freecadcmd" housing/build.sh`, same
   variables for `docs/make_images.sh`.
 - Never commit Hammond's `1556BBK.*` or the full `roomie_fit.FCStd` (contains it): third-party geometry.
-- `../all_datasheets/`: datasheets. **Never commit datasheets** (the repo may be public; `.gitignore` blocks `*.pdf`).
+- `../all_datasheets/`: datasheets. **Never commit datasheets** (the repo may be public; `.gitignore` blocks `*.pdf` except our own schematics and drilling template).
 - `../libs/`: raw EasyEDA/vendor part downloads (.elibz etc.) the project libs were imported from. Not referenced by the projects.
 
 3D models for the EasyEDA-imported parts live in each board's `EASYEDA_MODELS/` (committed;

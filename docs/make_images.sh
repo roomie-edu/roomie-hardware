@@ -1,5 +1,5 @@
 #!/bin/sh
-# Recreate all pictures in docs/images. Run housing/build.sh first (the housing pictures use its roomie_fit.FCStd).
+# Recreate all pictures in docs/images and the schematic PDFs in docs. Run housing/build.sh first (the housing pictures use its roomie_fit.FCStd).
 # Needs KiCad (default: Flatpak), FreeCAD, and Python with numpy and Pillow. Variables as in housing/build.sh.
 set -e
 REPO=$(cd "$(dirname "$0")/.." && pwd)
@@ -14,6 +14,7 @@ for spec in mainboard:mainboard/roomie_v08:1600:2600 expansion:expansion-board/r
     pcb="$REPO/$b.kicad_pcb"
     $KICAD_CLI sch export svg -o "$TMP/sch_$name" "$REPO/$b.kicad_sch" >/dev/null
     cp "$TMP/sch_$name/$(basename $b).svg" "$OUT/schematic-$name.svg"
+    $KICAD_CLI sch export pdf -o "$REPO/docs/schematic-$name.pdf" "$REPO/$b.kicad_sch" >/dev/null
     for s in F B; do
         [ $s = F ] && side=top mir= || { side=bottom; mir=--mirror; }
         $KICAD_CLI pcb export svg --mode-single --fit-page-to-board --exclude-drawing-sheet $mir \
