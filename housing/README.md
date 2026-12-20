@@ -3,21 +3,9 @@
 The boards go into a **Hammond 1556B** housing with cutouts. `roomie_fit.py` builds a 3D model of everything in FreeCAD,
 cuts the openings and checks whether anything collides. The current result is in [`fit_report.txt`](fit_report.txt).
 
-## Parts for one device
+## Screws
 
-| Part | Number | Quantity |
-|---|---|---|
-| Housing, Hammond 1556B (including cover screws) | 1556BBK | 1 |
-| Legs, 10 mm high | – | 4 |
-| Speaker, Ekulit LSM-34M/F | 115050 | 1 |
-| Arcade button, Joy-IT Button-xxx-Micro, green and red | – | 1 each |
-| Light pipe, Bivar PLP5-2-250 | Ettinger 063.67.211 | 1 |
-| Ribbon cable, Würth, 12 pins, 0.5 mm, 50 mm, contacts on the same side | 687612050002 | 1 |
-| Spacer, Harwin, nylon, 3 mm high | R40-6710394 | 4 |
-| Mainboard screws, self-tapping #6 × 1/2" (3.5 × 13 mm) | e.g. Hammond SC527-50 | 4 |
-| Expansion board screws, self-tapping #6 × 1/4" | Hammond SC526-50 | 2 |
-| Soft closed-cell foam, 6 mm, for the ring around the microphone | – | 1 piece |
-
+The mainboard (on 3 mm spacers) needs self-tapping #6 × 1/2" (3.5 × 13 mm) screws, the expansion board #6 × 1/4".
 **Don't use the long screws for the expansion board:** its screw holes are only 5.5 mm deep.
 
 ## Drilling template

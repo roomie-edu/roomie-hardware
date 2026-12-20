@@ -9,10 +9,6 @@
 		(date "2026-12-13")
 		(rev "A")
 		(company "Patrick Gerling (layout) / Dominik Weber")
-		(comment 1 "ESP32-S3-WROOM-1 mainboard, 2 layers, 1.6 mm, 42 x 74 mm")
-		(comment 2 "J6: 12-pin 0.5 mm FFC to expansion board (type A, same-side contacts)")
-		(comment 3 "Expansion board stacks ~20 mm above the bottom mounting-hole pair")
-		(comment 4 "Source: roomie-hardware repo")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -7002,7 +6998,7 @@
 		)
 		(uuid "297d6a28-c7f1-48cf-afcf-71dece6df9e5")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(PCB BOTTOM SIDE)"
 		(exclude_from_sim no)
 		(at 167.894 70.612 0)
 		(effects
@@ -7041,7 +7037,7 @@
 		)
 		(uuid "39302bd7-6afa-4f7f-b23c-eb8d741a4b06")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(PCB BOTTOM SIDE)"
 		(exclude_from_sim no)
 		(at 269.748 20.574 0)
 		(effects
@@ -7169,7 +7165,7 @@
 		)
 		(uuid "80569486-bd20-4757-92cf-f222362ecc9f")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(AMP BOTTOM, J7 TOP)"
 		(exclude_from_sim no)
 		(at 75.692 152.908 0)
 		(effects
@@ -7255,7 +7251,7 @@
 		)
 		(uuid "a1fc30d9-662e-4adf-8986-ae7792110296")
 	)
-	(text "ESP-PROG has\nauto-reset curcuit"
+	(text "ESP-PROG has\nauto-reset circuit"
 		(exclude_from_sim no)
 		(at 268.732 90.17 0)
 		(effects
@@ -7265,7 +7261,7 @@
 		)
 		(uuid "a2e4ac2d-67ac-45b4-a6b0-9a97e2b376ef")
 	)
-	(text "ESP-PROG has\nauto-reset curcuit"
+	(text "ESP-PROG has\nauto-reset circuit"
 		(exclude_from_sim no)
 		(at 244.348 79.248 0)
 		(effects
@@ -7295,7 +7291,7 @@
 		)
 		(uuid "b2716f4d-2e84-4f69-965f-a7066403c84d")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(PCB BOTTOM SIDE)"
 		(exclude_from_sim no)
 		(at 130.302 158.75 0)
 		(effects
@@ -7364,7 +7360,7 @@
 		)
 		(uuid "c19fbbb8-7bf3-4986-84cf-ea44bdbdc260")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(PCB TOP SIDE)"
 		(exclude_from_sim no)
 		(at 110.236 108.204 0)
 		(effects
@@ -7452,17 +7448,6 @@
 		)
 		(uuid "daeea10a-0254-4d99-a406-1a18f8de856a")
 	)
-	(text "TODO: (Optional) Consider switching off parts for power saving (speaker, mic, SD card)"
-		(exclude_from_sim no)
-		(at 52.832 7.874 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 0 132 0 1)
-			)
-		)
-		(uuid "de59d8c4-9865-4ecc-91f0-c2e2e707babb")
-	)
 	(text "Separate LDO \nfor SD card module"
 		(exclude_from_sim no)
 		(at 103.632 53.594 0)
@@ -7483,7 +7468,7 @@
 		)
 		(uuid "f7164a41-e5d8-471e-aff1-a4e793d96a90")
 	)
-	(text "(PCB ??? SIDE)"
+	(text "(PCB TOP SIDE)"
 		(exclude_from_sim no)
 		(at 33.782 23.368 0)
 		(effects

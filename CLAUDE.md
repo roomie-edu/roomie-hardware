@@ -22,7 +22,7 @@ Git rules (owner's wishes):
 | `mainboard/roomie_v08.kicad_{pro,sch,pcb}` | Mainboard project. `NOTES.txt` = original to-do notes (German). `U4_KNOB_REVERT.md` = U4 position before the 2026-12-15 shift. |
 | `expansion-board/roomie_v08_exp_board.kicad_{pro,sch,pcb}` | Expansion board project. |
 | `expansion-board/jlcpcb/` | JLCPCB order outputs (Gerber zip, BOM, CPL, ordering notes). |
-| `housing/` | Fit script `roomie_fit.py`, `build.sh`, drilling template, fit report, simplified speaker/button models, parts list. |
+| `housing/` | Fit script `roomie_fit.py`, `build.sh`, drilling template, fit report, simplified speaker/button models. No parts list: that goes on the website (owner). |
 | `docs/` | Front-page pictures (`images/`) and `make_images.sh`, which recreates them. **Run both scripts after a board or housing change.** |
 | `*/libs/` | Project-local symbol/footprint libs, loaded via `${KIPRJMOD}/libs/...` (`project-roomie-main` / `project-roomie`). |
 
@@ -49,9 +49,7 @@ J6 has the mic I2S pins in a different order and does **not** match the expansio
 Layout for both boards: Patrick Gerling. The title blocks say "Patrick Gerling (layout) / Dominik Weber".
 
 **Title blocks** (bottom right, all four sheets, schematic and PCB): title, date 2026-12-13, Rev **A**
-(nothing fabricated yet; bump the rev after an ordered version changes), company as above. Comments 1–4:
-board summary (chip, 2 layers, 1.6 mm, size); J6 FFC (type A, same-side contacts); stacking (mainboard)
-or assembly note (expansion: JLCPCB, MK1 bottom port, do not wash); "Source: roomie-hardware repo".
+(nothing fabricated yet; bump the rev after an ordered version changes), company as above. No comment lines: the owner wants no detail information there (removed 2026-12-20).
 
 ## Board facts
 
@@ -355,6 +353,7 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
       - Decision: leave it and test Wi-Fi range on the first boards. If range is weak, add a no-copper area on both
         layers of the expansion board over that corner (check MH4's GND stays connected, then DRC and regenerate
         `jlcpcb/`). The housing fixes the gap at 21.3 mm (see "Housing").
+- [ ] Idea, optional (was a TODO text in the mainboard schematic until 2026-12-20): switch off parts to save power (speaker, mic, SD card).
 - [ ] Nobody has reviewed the changes interactively in the KiCad GUI yet. Do that before ordering.
 
 ## Tooling notes (for Claude)

@@ -9,10 +9,6 @@
 		(date "2026-12-13")
 		(rev "A")
 		(company "Patrick Gerling (layout) / Dominik Weber")
-		(comment 1 "ICS-43434 I2S mic + WS2812B-MINI LED, 2 layers, 1.6 mm, 42 x 22 mm")
-		(comment 2 "J6: 12-pin 0.5 mm FFC to mainboard (type A, same-side contacts)")
-		(comment 3 "Assembly: JLCPCB (jlcpcb/ BOM + CPL); MK1 bottom port, do not wash")
-		(comment 4 "Source: roomie-hardware repo")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x14_Pin"
@@ -2427,7 +2423,7 @@
 		)
 		(uuid "9085876b-ef79-4514-819e-741742d9f3a6")
 	)
-	(text "Note: Consider \n(grounded) sound whole \nand PCB thickness!"
+	(text "Note: Consider \n(grounded) sound hole \nand PCB thickness!"
 		(exclude_from_sim no)
 		(at 214.376 86.868 0)
 		(effects
@@ -2473,7 +2469,7 @@
 		)
 		(uuid "b8cd02e7-174d-4b28-82f6-f92e66b25710")
 	)
-	(text "(PCB TOP SIDE)"
+	(text "(U1 BOTTOM, LED TOP)"
 		(exclude_from_sim no)
 		(at 143.256 84.074 0)
 		(effects

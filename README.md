@@ -53,7 +53,7 @@ Click a picture to see it full size. The layouts of the back are mirrored, as if
 |---|---|
 | [`mainboard/`](mainboard) | KiCad 10 project of the mainboard |
 | [`expansion-board/`](expansion-board) | KiCad 10 project of the expansion board, with the JLCPCB order files |
-| [`housing/`](housing) | Fit check of the boards in the housing, drilling template, parts list for the assembly |
+| [`housing/`](housing) | Fit check of the boards in the housing, drilling template |
 | [`docs/`](docs) | Pictures on this page, and the script that makes them |
 
 ## Credits

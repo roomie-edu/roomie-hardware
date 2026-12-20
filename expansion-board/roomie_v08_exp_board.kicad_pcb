@@ -12,10 +12,6 @@
 		(date "2026-12-13")
 		(rev "A")
 		(company "Patrick Gerling (layout) / Dominik Weber")
-		(comment 1 "ICS-43434 I2S mic + WS2812B-MINI LED, 2 layers, 1.6 mm, 42 x 22 mm")
-		(comment 2 "J6: 12-pin 0.5 mm FFC to mainboard (type A, same-side contacts)")
-		(comment 3 "Assembly: JLCPCB (jlcpcb/ BOM + CPL); MK1 bottom port, do not wash")
-		(comment 4 "Source: roomie-hardware repo")
 	)
 	(layers
 		(0 "F.Cu" signal)
