@@ -1,11 +1,6 @@
 # roomie hardware
 
-Circuit boards and housing for **roomie**, a small home-automation device with two arcade buttons, a volume wheel,
-a microphone, a speaker and a status light.
-
 <p align="center"><img src="docs/images/device.png" width="560" alt="3D view of the closed roomie device"></p>
-
-> **Status:** v0.8, revision A. This version hasn't been manufactured yet.
 
 ## What's inside
 
@@ -49,7 +44,7 @@ Schematic as PDF: [`schematic-mainboard.pdf`](docs/schematic-mainboard.pdf)
 
 Schematic as PDF: [`schematic-expansion.pdf`](docs/schematic-expansion.pdf)
 
-Click a picture to see it full size. The layouts of the back are mirrored, as if you were looking at the back.
+The layouts of the back are mirrored, as if you were looking at the back.
 
 ## Folders
 
@@ -62,4 +57,4 @@ Click a picture to see it full size. The layouts of the back are mirrored, as if
 
 ## Credits
 
-Layout: Patrick Gerling. Hardware: Dominik Weber.
+Layout: Patrick Gerling. Schematic: Dominik Weber.
