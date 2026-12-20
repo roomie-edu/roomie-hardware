@@ -64,8 +64,9 @@ away from USB-C), not rotated, component side (B) facing down. That gap comes fr
 sits on the shallow part's PCB bosses, the expansion board's F side on the deep part's bosses (see Open points). The two J6 connectors are then
 directly above each other (within 0.01 mm) and face the same way. Mainboard pin N lands on
 expansion pin 13−N, which matches both schematics (checked for every signal). Use a U-loop
-FFC with contacts on the **same side** at both ends ("type A"), about 35–40 mm long (verify
-with a real cable at the 18.3 mm gap).
+FFC with contacts on the **same side** at both ends ("type A"), **50 mm long: Würth 687612050002** (checked 2026-12-20 for
+the 18.3 mm gap; 12 pins, 0.5 mm, Type 1). 30 mm is too short, at 40 mm the stiff ends get in the way of the bend, and
+from 60 mm the loop reaches J3. Don't confuse it with 6877..., which has opposite-side contacts.
 
 ## Changes made since the PG-new original (formerly the "PG-fix" copy)
 
@@ -332,7 +333,9 @@ matches. KiCad overwrites `.kicad_pro`/`.kicad_pcb` when it saves, so don't edit
         the legs are 10 mm high (owner), so 5.6 mm stay free.
         - Magnet top at h 11.2 ± 0.5; 1.1 mm to the ESP32 with the **3 mm spacers**.
         - **Spacers: Harwin R40-6710394** (owner's pick, 2026-12-20): nylon, 3 mm high, 6.3 mm outside, 4.2 mm hole. The posts (Ø 6, bore 2.8 mm)
-          take **#6 (3.5 mm) self-tapping screws**, so the spacer has 0.35 mm of play. Screws about 3.5 × 13 mm (1/2").
+          take **#6 (3.5 mm) self-tapping screws**, so the spacer has 0.35 mm of play. Mainboard screws: #6 × 1/2" (3.5 × 13 mm),
+          e.g. Hammond SC527-50; 8.4 mm go into the 10 mm deep posts. Expansion board: Hammond's PCB screw SC526-50 (#6 × 1/4", 6.35 mm),
+          4.75 mm into posts that are only 5.5 mm deep. **Never use the long ones there**: they'd push into the housing's visible top.
           For the spacer at MH4, R7 and C11 were moved 0.7 mm east on 2026-12-20 (with one GND via, now at 159.15, 121.133); their pads
           are now at least 0.3 mm clear of it even with the play used up. Don't move them back. Backup: `*.before-mh4`.
         - The magnet's edge (x 181.5) is about 2 mm from the ESP32 antenna sideways: test the Wi-Fi range.
